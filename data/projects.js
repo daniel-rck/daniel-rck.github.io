@@ -224,7 +224,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/amigo-pincel",
     "live": "https://pincel.amigo-labs.dev",
     "stars": 1,
-    "pushed": "2026-11-27T09:09:19Z",
+    "pushed": "2026-12-01T22:23:07Z",
     "featured": false
   },
   {
@@ -289,7 +289,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/amigo-native",
     "live": "https://native.amigo-labs.dev",
     "stars": 1,
-    "pushed": "2026-11-23T23:17:21Z",
+    "pushed": "2026-11-30T23:05:52Z",
     "featured": false
   },
   {
@@ -491,7 +491,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/website",
     "live": "https://amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-11-27T13:35:25Z",
+    "pushed": "2026-12-01T11:36:10Z",
     "featured": false
   },
   {
@@ -511,7 +511,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/amigo-krake",
     "live": "https://amigo-labs.dev/krake",
     "stars": 0,
-    "pushed": "2026-11-27T06:35:08Z",
+    "pushed": "2026-12-01T07:20:49Z",
     "featured": false
   },
   {
