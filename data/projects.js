@@ -223,8 +223,8 @@ window.PROJECTS = [
     ],
     "repo": "https://github.com/amigo-labs/amigo-pincel",
     "live": "https://pincel.amigo-labs.dev",
-    "stars": 1,
-    "pushed": "2026-12-01T22:23:07Z",
+    "stars": 4,
+    "pushed": "2026-12-02T06:33:51Z",
     "featured": false
   },
   {
@@ -244,7 +244,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/amigo-engine",
     "live": null,
     "stars": 3,
-    "pushed": "2026-11-28T13:14:21Z",
+    "pushed": "2026-12-02T22:31:35Z",
     "featured": false
   },
   {
