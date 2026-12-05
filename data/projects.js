@@ -243,8 +243,8 @@ window.PROJECTS = [
     ],
     "repo": "https://github.com/amigo-labs/amigo-engine",
     "live": null,
-    "stars": 3,
-    "pushed": "2026-12-03T22:00:38Z",
+    "stars": 4,
+    "pushed": "2026-12-05T13:13:59Z",
     "featured": false
   },
   {
