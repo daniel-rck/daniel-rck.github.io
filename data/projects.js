@@ -122,49 +122,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "amigo-metropolis",
-    "name": "amigo-metropolis",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "games",
-    "emoji": "🏙️",
-    "desc": {
-      "de": "Browser-Hommage an Future Cop: Precinct Assault, ein Proto-MOBA",
-      "en": "Browser-based Future Cop: Precinct Assault homage, a proto-MOBA"
-    },
-    "tech": [
-      "Three.js",
-      "Cloudflare"
-    ],
-    "repo": "https://github.com/amigo-labs/amigo-metropolis",
-    "live": "https://metropolis.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-11-09T21:51:12Z",
-    "featured": false
-  },
-  {
-    "id": "amigo-diomano",
-    "name": "amigo-diomano",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "games",
-    "emoji": "🌋",
-    "desc": {
-      "de": "1-gegen-1-Götterspiel auf einem Kugelplaneten — du formst das Land, dein Volk erledigt den Rest",
-      "en": "1v1 god game on a spherical planet — you shape the land, your people do the rest"
-    },
-    "tech": [
-      "Rust",
-      "WASM",
-      "Three.js"
-    ],
-    "repo": "https://github.com/amigo-labs/amigo-diomano",
-    "live": "https://diomano.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-10-18T18:10:20Z",
-    "featured": false
-  },
-  {
     "id": "Minispiele",
     "name": "Minispiele",
     "owner": "daniel-rck",
@@ -205,91 +162,45 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "amigo-pincel",
-    "name": "amigo-pincel",
+    "id": "pincel",
+    "name": "pincel",
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "creative",
     "emoji": "🎨",
     "desc": {
-      "de": "Pixel-Art-Editor, im Browser und auf dem Desktop",
-      "en": "Pixel art editor, in the browser and on the desktop"
+      "de": "A pixel-art and image editor for web, windows, macos and linux",
+      "en": "A pixel-art and image editor for web, windows, macos and linux"
     },
     "tech": [
-      "Svelte",
       "Rust",
-      "PWA",
-      "Tauri"
+      "Tauri",
+      "WASM"
     ],
-    "repo": "https://github.com/amigo-labs/amigo-pincel",
+    "repo": "https://github.com/amigo-labs/pincel",
     "live": "https://pincel.amigo-labs.dev",
     "stars": 7,
     "pushed": "2026-12-03T04:04:32Z",
     "featured": false
   },
   {
-    "id": "amigo-engine",
-    "name": "amigo-engine",
+    "id": "werft",
+    "name": "werft",
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "creative",
-    "emoji": "🎮",
+    "emoji": "🎨",
     "desc": {
-      "de": "2D-Pixel-Art-Game-Engine in Rust",
-      "en": "2D pixel art game engine in Rust"
+      "de": "A pixel-art game engine with built-in editor, AI asset generation, and algorithmic chiptune music.",
+      "en": "A pixel-art game engine with built-in editor, AI asset generation, and algorithmic chiptune music."
     },
     "tech": [
       "Rust"
     ],
-    "repo": "https://github.com/amigo-labs/amigo-engine",
+    "repo": "https://github.com/amigo-labs/werft",
     "live": null,
     "stars": 4,
-    "pushed": "2026-12-05T13:13:59Z",
-    "featured": false
-  },
-  {
-    "id": "amigo-trommel",
-    "name": "amigo-trommel",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "creative",
-    "emoji": "🥁",
-    "desc": {
-      "de": "Game-Audio-Werkzeug mit sample-basierten Stimmen und Strudel-Patterns",
-      "en": "Game audio authoring with sample-based voices and Strudel patterns"
-    },
-    "tech": [
-      "Svelte",
-      "Rust",
-      "PWA",
-      "Tauri"
-    ],
-    "repo": "https://github.com/amigo-labs/amigo-trommel",
-    "live": null,
-    "stars": 0,
-    "pushed": "2026-11-08T20:05:21Z",
-    "featured": false
-  },
-  {
-    "id": "amigo-native",
-    "name": "amigo-native",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "dev",
-    "emoji": "📦",
-    "desc": {
-      "de": "Native Node.js-Pakete auf Rust-Basis, dazu WASM für den Browser",
-      "en": "Rust-powered native Node.js packages, plus wasm for the browser"
-    },
-    "tech": [
-      "Rust",
-      "WASM",
-      "Node"
-    ],
-    "repo": "https://github.com/amigo-labs/amigo-native",
-    "live": "https://native.amigo-labs.dev",
-    "stars": 1,
-    "pushed": "2026-11-30T23:05:52Z",
+    "pushed": "2026-12-06T19:26:46Z",
     "featured": false
   },
   {
@@ -310,7 +221,29 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/Codes",
     "live": "https://codes.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-09-22T21:25:59Z",
+    "pushed": "2026-12-07T09:16:02Z",
+    "featured": false
+  },
+  {
+    "id": "native",
+    "name": "native",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "dev",
+    "emoji": "🛠️",
+    "desc": {
+      "de": "Rust-powered native Node.js packages",
+      "en": "Rust-powered native Node.js packages"
+    },
+    "tech": [
+      "JavaScript",
+      "Node",
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/native",
+    "live": "https://native.amigo-labs.dev",
+    "stars": 1,
+    "pushed": "2026-12-06T14:05:52Z",
     "featured": false
   },
   {
@@ -491,12 +424,32 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/website",
     "live": "https://amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-01T11:36:10Z",
+    "pushed": "2026-12-07T11:21:21Z",
     "featured": false
   },
   {
-    "id": "amigo-krake",
-    "name": "amigo-krake",
+    "id": "metropolis",
+    "name": "metropolis",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/metropolis",
+    "live": "https://metropolis.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-07T07:05:05Z",
+    "featured": false
+  },
+  {
+    "id": "diomano",
+    "name": "diomano",
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "other",
@@ -508,15 +461,55 @@ window.PROJECTS = [
     "tech": [
       "Rust"
     ],
-    "repo": "https://github.com/amigo-labs/amigo-krake",
+    "repo": "https://github.com/amigo-labs/diomano",
+    "live": "https://diomano.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-06T21:51:54Z",
+    "featured": false
+  },
+  {
+    "id": "clove",
+    "name": "clove",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/clove",
+    "live": "https://clove.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-06T21:29:36Z",
+    "featured": false
+  },
+  {
+    "id": "krake",
+    "name": "krake",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/krake",
     "live": "https://amigo-labs.dev/krake",
     "stars": 0,
     "pushed": "2026-12-01T07:20:49Z",
     "featured": false
   },
   {
-    "id": "amigo-blinzel",
-    "name": "amigo-blinzel",
+    "id": "blinzel",
+    "name": "blinzel",
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "other",
@@ -528,7 +521,7 @@ window.PROJECTS = [
     "tech": [
       "Rust"
     ],
-    "repo": "https://github.com/amigo-labs/amigo-blinzel",
+    "repo": "https://github.com/amigo-labs/blinzel",
     "live": "https://amigo-labs.dev/blinzel",
     "stars": 0,
     "pushed": "2026-11-21T22:11:48Z",
@@ -555,26 +548,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "amigo-clove",
-    "name": "amigo-clove",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/amigo-clove",
-    "live": "https://clove.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-10-27T15:35:28Z",
-    "featured": false
-  },
-  {
     "id": "Malbuch",
     "name": "Malbuch",
     "owner": "daniel-rck",
@@ -592,6 +565,46 @@ window.PROJECTS = [
     "live": "https://malbuch.daniel-rck.workers.dev",
     "stars": 0,
     "pushed": "2026-10-22T19:44:14Z",
+    "featured": false
+  },
+  {
+    "id": "trommel",
+    "name": "trommel",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/trommel",
+    "live": null,
+    "stars": 0,
+    "pushed": "2026-12-07T10:37:41Z",
+    "featured": false
+  },
+  {
+    "id": "threadwalker",
+    "name": "threadwalker",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/threadwalker",
+    "live": null,
+    "stars": 0,
+    "pushed": "2026-12-06T13:50:07Z",
     "featured": false
   },
   {
@@ -615,8 +628,8 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "amigo-sofarr",
-    "name": "amigo-sofarr",
+    "id": "sofarr",
+    "name": "sofarr",
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "other",
@@ -628,15 +641,15 @@ window.PROJECTS = [
     "tech": [
       "Rust"
     ],
-    "repo": "https://github.com/amigo-labs/amigo-sofarr",
+    "repo": "https://github.com/amigo-labs/sofarr",
     "live": null,
     "stars": 0,
     "pushed": "2026-11-23T07:06:17Z",
     "featured": false
   },
   {
-    "id": "amigo-neoforo",
-    "name": "amigo-neoforo",
+    "id": "neoforo",
+    "name": "neoforo",
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "other",
@@ -646,7 +659,7 @@ window.PROJECTS = [
       "en": ""
     },
     "tech": [],
-    "repo": "https://github.com/amigo-labs/amigo-neoforo",
+    "repo": "https://github.com/amigo-labs/neoforo",
     "live": null,
     "stars": 0,
     "pushed": "2026-11-08T20:12:31Z",
