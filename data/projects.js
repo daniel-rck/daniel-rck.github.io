@@ -101,6 +101,26 @@ window.PAGES = [
 
 window.PROJECTS = [
   {
+    "id": "Minispiele",
+    "name": "Minispiele",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "games",
+    "emoji": "🕹️",
+    "desc": {
+      "de": "65 Minispiele in einer Offline-App",
+      "en": "65 mini-games in one offline app"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Minispiele",
+    "live": "https://minispiele.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-10T15:25:14Z",
+    "featured": false
+  },
+  {
     "id": "HamsterFlight",
     "name": "HamsterFlight",
     "owner": "daniel-rck",
@@ -118,27 +138,7 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/HamsterFlight",
     "live": "https://hamsterflight.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-11-18T08:24:22Z",
-    "featured": false
-  },
-  {
-    "id": "Minispiele",
-    "name": "Minispiele",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "games",
-    "emoji": "🕹️",
-    "desc": {
-      "de": "65 Minispiele in einer Offline-App",
-      "en": "65 mini-games in one offline app"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Minispiele",
-    "live": "https://minispiele.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-10-08T07:47:26Z",
+    "pushed": "2026-12-10T15:01:28Z",
     "featured": false
   },
   {
@@ -180,7 +180,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/pincel",
     "live": "https://pincel.amigo-labs.dev",
     "stars": 7,
-    "pushed": "2026-12-08T12:59:48Z",
+    "pushed": "2026-12-10T02:28:16Z",
     "featured": false
   },
   {
@@ -204,6 +204,27 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "Codes",
+    "name": "Codes",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "dev",
+    "emoji": "🔣",
+    "desc": {
+      "de": "Barcodes und QR-Codes scannen und erstellen",
+      "en": "Scan and create barcodes and QR codes"
+    },
+    "tech": [
+      "PWA",
+      "WASM"
+    ],
+    "repo": "https://github.com/daniel-rck/Codes",
+    "live": "https://codes.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-10T15:06:00Z",
+    "featured": false
+  },
+  {
     "id": "native",
     "name": "native",
     "owner": "amigo-labs",
@@ -223,27 +244,6 @@ window.PROJECTS = [
     "live": "https://native.amigo-labs.dev",
     "stars": 1,
     "pushed": "2026-12-08T07:54:59Z",
-    "featured": false
-  },
-  {
-    "id": "Codes",
-    "name": "Codes",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "dev",
-    "emoji": "🔣",
-    "desc": {
-      "de": "Barcodes und QR-Codes scannen und erstellen",
-      "en": "Scan and create barcodes and QR codes"
-    },
-    "tech": [
-      "PWA",
-      "WASM"
-    ],
-    "repo": "https://github.com/daniel-rck/Codes",
-    "live": "https://codes.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-07T09:16:02Z",
     "featured": false
   },
   {
@@ -304,7 +304,67 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/ErinnerMich",
     "live": "https://erinnermich.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-10-08T07:47:54Z",
+    "pushed": "2026-12-10T15:06:59Z",
+    "featured": false
+  },
+  {
+    "id": "Zeiterfassung",
+    "name": "Zeiterfassung",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "⏱️",
+    "desc": {
+      "de": "Für die persönliche Arbeitszeiterfassung",
+      "en": "For personal work-time tracking"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Zeiterfassung",
+    "live": "https://zeiterfassung.daniel-rck.workers.dev/",
+    "stars": 0,
+    "pushed": "2026-12-10T15:06:27Z",
+    "featured": false
+  },
+  {
+    "id": "Pizzateig",
+    "name": "Pizzateig",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🍕",
+    "desc": {
+      "de": "Pizzateig-Rechner mit intelligenter Skalierung und lokalem Rezept-Sharing",
+      "en": "Pizza dough calculator with smart scaling and local recipe sharing"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Pizzateig",
+    "live": "https://pizzateig.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-10T15:06:10Z",
+    "featured": false
+  },
+  {
+    "id": "Tennisturnier",
+    "name": "Tennisturnier",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🎾",
+    "desc": {
+      "de": "Für kleine Tennisturniere",
+      "en": "For running small tennis tournaments"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Tennisturnier",
+    "live": "https://tennisturnier.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-10T15:04:53Z",
     "featured": false
   },
   {
@@ -328,46 +388,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "Zeiterfassung",
-    "name": "Zeiterfassung",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "⏱️",
-    "desc": {
-      "de": "Für die persönliche Arbeitszeiterfassung",
-      "en": "For personal work-time tracking"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Zeiterfassung",
-    "live": "https://zeiterfassung.daniel-rck.workers.dev/",
-    "stars": 0,
-    "pushed": "2026-10-08T07:46:27Z",
-    "featured": false
-  },
-  {
-    "id": "Tennisturnier",
-    "name": "Tennisturnier",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🎾",
-    "desc": {
-      "de": "Für kleine Tennisturniere",
-      "en": "For running small tennis tournaments"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Tennisturnier",
-    "live": "https://tennisturnier.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-10-08T07:44:22Z",
-    "featured": false
-  },
-  {
     "id": "Tankzettel",
     "name": "Tankzettel",
     "owner": "daniel-rck",
@@ -388,26 +408,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "Pizzateig",
-    "name": "Pizzateig",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🍕",
-    "desc": {
-      "de": "Pizzateig-Rechner mit intelligenter Skalierung und lokalem Rezept-Sharing",
-      "en": "Pizza dough calculator with smart scaling and local recipe sharing"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Pizzateig",
-    "live": "https://pizzateig.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-09-22T21:24:20Z",
-    "featured": false
-  },
-  {
     "id": "metropolis",
     "name": "metropolis",
     "owner": "amigo-labs",
@@ -424,7 +424,67 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/metropolis",
     "live": "https://metropolis.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-09T15:06:56Z",
+    "pushed": "2026-12-10T15:56:53Z",
+    "featured": false
+  },
+  {
+    "id": "diomano",
+    "name": "diomano",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/diomano",
+    "live": "https://diomano.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-10T15:52:37Z",
+    "featured": false
+  },
+  {
+    "id": "clove",
+    "name": "clove",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/clove",
+    "live": "https://clove.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-10T15:44:44Z",
+    "featured": false
+  },
+  {
+    "id": "website",
+    "name": "website",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/website",
+    "live": "https://amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-09T22:30:15Z",
     "featured": false
   },
   {
@@ -448,46 +508,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "website",
-    "name": "website",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/website",
-    "live": "https://amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-08T22:34:16Z",
-    "featured": false
-  },
-  {
-    "id": "clove",
-    "name": "clove",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/clove",
-    "live": "https://clove.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-08T14:07:53Z",
-    "featured": false
-  },
-  {
     "id": "blinzel",
     "name": "blinzel",
     "owner": "amigo-labs",
@@ -505,26 +525,6 @@ window.PROJECTS = [
     "live": "https://amigo-labs.dev/blinzel",
     "stars": 0,
     "pushed": "2026-12-08T13:04:31Z",
-    "featured": false
-  },
-  {
-    "id": "diomano",
-    "name": "diomano",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/diomano",
-    "live": "https://diomano.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-08T07:41:01Z",
     "featured": false
   },
   {
@@ -584,7 +584,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/threadwalker",
     "live": null,
     "stars": 0,
-    "pushed": "2026-12-08T14:05:10Z",
+    "pushed": "2026-12-10T15:15:16Z",
     "featured": false
   },
   {
