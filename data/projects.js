@@ -408,6 +408,46 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "website",
+    "name": "website",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/website",
+    "live": "https://amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-11T20:37:43Z",
+    "featured": false
+  },
+  {
+    "id": "blinzel",
+    "name": "blinzel",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/blinzel",
+    "live": "https://amigo-labs.dev/blinzel",
+    "stars": 0,
+    "pushed": "2026-12-11T09:13:07Z",
+    "featured": false
+  },
+  {
     "id": "metropolis",
     "name": "metropolis",
     "owner": "amigo-labs",
@@ -424,27 +464,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/metropolis",
     "live": "https://metropolis.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-10T15:56:53Z",
-    "featured": false
-  },
-  {
-    "id": "diomano",
-    "name": "diomano",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/diomano",
-    "live": "https://diomano.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-10T15:52:37Z",
+    "pushed": "2026-12-11T08:19:02Z",
     "featured": false
   },
   {
@@ -464,12 +484,12 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/clove",
     "live": "https://clove.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-10T15:44:44Z",
+    "pushed": "2026-12-10T20:29:02Z",
     "featured": false
   },
   {
-    "id": "website",
-    "name": "website",
+    "id": "diomano",
+    "name": "diomano",
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "other",
@@ -479,12 +499,12 @@ window.PROJECTS = [
       "en": ""
     },
     "tech": [
-      "TypeScript"
+      "Rust"
     ],
-    "repo": "https://github.com/amigo-labs/website",
-    "live": "https://amigo-labs.dev",
+    "repo": "https://github.com/amigo-labs/diomano",
+    "live": "https://diomano.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-09T22:30:15Z",
+    "pushed": "2026-12-10T20:21:19Z",
     "featured": false
   },
   {
@@ -505,26 +525,6 @@ window.PROJECTS = [
     "live": "https://amigo-labs.dev/krake",
     "stars": 0,
     "pushed": "2026-12-09T13:15:12Z",
-    "featured": false
-  },
-  {
-    "id": "blinzel",
-    "name": "blinzel",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/blinzel",
-    "live": "https://amigo-labs.dev/blinzel",
-    "stars": 0,
-    "pushed": "2026-12-08T13:04:31Z",
     "featured": false
   },
   {
