@@ -200,7 +200,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/werft",
     "live": null,
     "stars": 4,
-    "pushed": "2026-12-08T07:41:22Z",
+    "pushed": "2026-12-12T13:12:28Z",
     "featured": false
   },
   {
@@ -408,6 +408,26 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "metropolis",
+    "name": "metropolis",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/metropolis",
+    "live": "https://metropolis.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-12T19:30:06Z",
+    "featured": false
+  },
+  {
     "id": "website",
     "name": "website",
     "owner": "amigo-labs",
@@ -445,26 +465,6 @@ window.PROJECTS = [
     "live": "https://amigo-labs.dev/blinzel",
     "stars": 0,
     "pushed": "2026-12-11T09:13:07Z",
-    "featured": false
-  },
-  {
-    "id": "metropolis",
-    "name": "metropolis",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/metropolis",
-    "live": "https://metropolis.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-11T08:19:02Z",
     "featured": false
   },
   {
