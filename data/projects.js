@@ -424,7 +424,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/metropolis",
     "live": "https://metropolis.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-12T19:30:06Z",
+    "pushed": "2026-12-12T21:23:03Z",
     "featured": false
   },
   {
