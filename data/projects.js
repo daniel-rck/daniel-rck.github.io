@@ -408,6 +408,46 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "krake",
+    "name": "krake",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/krake",
+    "live": "https://amigo-labs.dev/krake",
+    "stars": 0,
+    "pushed": "2026-12-14T14:17:12Z",
+    "featured": false
+  },
+  {
+    "id": "clove",
+    "name": "clove",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/clove",
+    "live": "https://clove.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-14T09:55:56Z",
+    "featured": false
+  },
+  {
     "id": "metropolis",
     "name": "metropolis",
     "owner": "amigo-labs",
@@ -424,7 +464,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/metropolis",
     "live": "https://metropolis.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-12T21:23:03Z",
+    "pushed": "2026-12-14T07:29:20Z",
     "featured": false
   },
   {
@@ -468,26 +508,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "clove",
-    "name": "clove",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/clove",
-    "live": "https://clove.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-10T20:29:02Z",
-    "featured": false
-  },
-  {
     "id": "diomano",
     "name": "diomano",
     "owner": "amigo-labs",
@@ -505,26 +525,6 @@ window.PROJECTS = [
     "live": "https://diomano.amigo-labs.dev",
     "stars": 0,
     "pushed": "2026-12-10T20:21:19Z",
-    "featured": false
-  },
-  {
-    "id": "krake",
-    "name": "krake",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/krake",
-    "live": "https://amigo-labs.dev/krake",
-    "stars": 0,
-    "pushed": "2026-12-09T13:15:12Z",
     "featured": false
   },
   {
@@ -568,6 +568,26 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "sofarr",
+    "name": "sofarr",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/sofarr",
+    "live": null,
+    "stars": 0,
+    "pushed": "2026-12-14T13:53:57Z",
+    "featured": false
+  },
+  {
     "id": "threadwalker",
     "name": "threadwalker",
     "owner": "amigo-labs",
@@ -605,26 +625,6 @@ window.PROJECTS = [
     "live": null,
     "stars": 0,
     "pushed": "2026-12-08T07:43:05Z",
-    "featured": false
-  },
-  {
-    "id": "sofarr",
-    "name": "sofarr",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/sofarr",
-    "live": null,
-    "stars": 0,
-    "pushed": "2026-12-08T07:42:05Z",
     "featured": false
   },
   {
