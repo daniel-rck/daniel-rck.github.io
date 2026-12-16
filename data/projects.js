@@ -101,26 +101,6 @@ window.PAGES = [
 
 window.PROJECTS = [
   {
-    "id": "Minispiele",
-    "name": "Minispiele",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "games",
-    "emoji": "🕹️",
-    "desc": {
-      "de": "65 Minispiele in einer Offline-App",
-      "en": "65 mini-games in one offline app"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Minispiele",
-    "live": "https://minispiele.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-10T15:25:14Z",
-    "featured": false
-  },
-  {
     "id": "HamsterFlight",
     "name": "HamsterFlight",
     "owner": "daniel-rck",
@@ -138,7 +118,27 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/HamsterFlight",
     "live": "https://hamsterflight.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-12-10T15:01:28Z",
+    "pushed": "2026-12-16T08:24:06Z",
+    "featured": false
+  },
+  {
+    "id": "Minispiele",
+    "name": "Minispiele",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "games",
+    "emoji": "🕹️",
+    "desc": {
+      "de": "65 Minispiele in einer Offline-App",
+      "en": "65 mini-games in one offline app"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Minispiele",
+    "live": "https://minispiele.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-10T15:25:14Z",
     "featured": false
   },
   {
@@ -408,6 +408,26 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "metropolis",
+    "name": "metropolis",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/metropolis",
+    "live": "https://metropolis.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-16T10:35:28Z",
+    "featured": false
+  },
+  {
     "id": "clove",
     "name": "clove",
     "owner": "amigo-labs",
@@ -465,26 +485,6 @@ window.PROJECTS = [
     "live": "https://amigo-labs.dev/krake",
     "stars": 0,
     "pushed": "2026-12-14T14:17:12Z",
-    "featured": false
-  },
-  {
-    "id": "metropolis",
-    "name": "metropolis",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/metropolis",
-    "live": "https://metropolis.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-14T07:29:20Z",
     "featured": false
   },
   {
