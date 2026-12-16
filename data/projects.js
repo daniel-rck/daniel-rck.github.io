@@ -204,27 +204,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "Codes",
-    "name": "Codes",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "dev",
-    "emoji": "🔣",
-    "desc": {
-      "de": "Barcodes und QR-Codes scannen und erstellen",
-      "en": "Scan and create barcodes and QR codes"
-    },
-    "tech": [
-      "PWA",
-      "WASM"
-    ],
-    "repo": "https://github.com/daniel-rck/Codes",
-    "live": "https://codes.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-10T15:06:00Z",
-    "featured": false
-  },
-  {
     "id": "native",
     "name": "native",
     "owner": "amigo-labs",
@@ -243,7 +222,28 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/native",
     "live": "https://native.amigo-labs.dev",
     "stars": 1,
-    "pushed": "2026-12-08T07:54:59Z",
+    "pushed": "2026-12-14T23:15:28Z",
+    "featured": false
+  },
+  {
+    "id": "Codes",
+    "name": "Codes",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "dev",
+    "emoji": "🔣",
+    "desc": {
+      "de": "Barcodes und QR-Codes scannen und erstellen",
+      "en": "Scan and create barcodes and QR codes"
+    },
+    "tech": [
+      "PWA",
+      "WASM"
+    ],
+    "repo": "https://github.com/daniel-rck/Codes",
+    "live": "https://codes.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-10T15:06:00Z",
     "featured": false
   },
   {
@@ -408,6 +408,46 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "clove",
+    "name": "clove",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/clove",
+    "live": "https://clove.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-15T09:36:54Z",
+    "featured": false
+  },
+  {
+    "id": "website",
+    "name": "website",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/website",
+    "live": "https://amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-15T03:19:44Z",
+    "featured": false
+  },
+  {
     "id": "krake",
     "name": "krake",
     "owner": "amigo-labs",
@@ -428,26 +468,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "clove",
-    "name": "clove",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/clove",
-    "live": "https://clove.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-14T09:55:56Z",
-    "featured": false
-  },
-  {
     "id": "metropolis",
     "name": "metropolis",
     "owner": "amigo-labs",
@@ -465,26 +485,6 @@ window.PROJECTS = [
     "live": "https://metropolis.amigo-labs.dev",
     "stars": 0,
     "pushed": "2026-12-14T07:29:20Z",
-    "featured": false
-  },
-  {
-    "id": "website",
-    "name": "website",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/website",
-    "live": "https://amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-11T20:37:43Z",
     "featured": false
   },
   {
