@@ -180,7 +180,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/pincel",
     "live": "https://pincel.amigo-labs.dev",
     "stars": 7,
-    "pushed": "2026-12-10T02:28:16Z",
+    "pushed": "2026-12-17T02:29:50Z",
     "featured": false
   },
   {
@@ -408,6 +408,26 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "krake",
+    "name": "krake",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/krake",
+    "live": "https://amigo-labs.dev/krake",
+    "stars": 0,
+    "pushed": "2026-12-17T00:09:12Z",
+    "featured": false
+  },
+  {
     "id": "metropolis",
     "name": "metropolis",
     "owner": "amigo-labs",
@@ -465,26 +485,6 @@ window.PROJECTS = [
     "live": "https://amigo-labs.dev",
     "stars": 0,
     "pushed": "2026-12-15T03:19:44Z",
-    "featured": false
-  },
-  {
-    "id": "krake",
-    "name": "krake",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/krake",
-    "live": "https://amigo-labs.dev/krake",
-    "stars": 0,
-    "pushed": "2026-12-14T14:17:12Z",
     "featured": false
   },
   {
