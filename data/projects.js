@@ -200,7 +200,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/werft",
     "live": null,
     "stars": 4,
-    "pushed": "2026-12-12T13:12:28Z",
+    "pushed": "2026-12-19T13:12:41Z",
     "featured": false
   },
   {
