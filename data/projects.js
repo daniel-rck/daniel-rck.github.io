@@ -222,7 +222,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/native",
     "live": "https://native.amigo-labs.dev",
     "stars": 1,
-    "pushed": "2026-12-14T23:15:28Z",
+    "pushed": "2026-12-21T23:26:47Z",
     "featured": false
   },
   {
@@ -408,6 +408,46 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "diomano",
+    "name": "diomano",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/diomano",
+    "live": "https://diomano.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-22T08:33:12Z",
+    "featured": false
+  },
+  {
+    "id": "metropolis",
+    "name": "metropolis",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/metropolis",
+    "live": "https://metropolis.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-22T00:03:49Z",
+    "featured": false
+  },
+  {
     "id": "clove",
     "name": "clove",
     "owner": "amigo-labs",
@@ -448,26 +488,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "metropolis",
-    "name": "metropolis",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/metropolis",
-    "live": "https://metropolis.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-16T10:35:28Z",
-    "featured": false
-  },
-  {
     "id": "website",
     "name": "website",
     "owner": "amigo-labs",
@@ -505,26 +525,6 @@ window.PROJECTS = [
     "live": "https://amigo-labs.dev/blinzel",
     "stars": 0,
     "pushed": "2026-12-11T09:13:07Z",
-    "featured": false
-  },
-  {
-    "id": "diomano",
-    "name": "diomano",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/diomano",
-    "live": "https://diomano.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-10T20:21:19Z",
     "featured": false
   },
   {
