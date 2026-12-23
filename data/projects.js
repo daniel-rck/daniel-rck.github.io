@@ -118,7 +118,7 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/HamsterFlight",
     "live": "https://hamsterflight.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-12-16T08:24:06Z",
+    "pushed": "2026-12-23T08:24:00Z",
     "featured": false
   },
   {
@@ -222,7 +222,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/native",
     "live": "https://native.amigo-labs.dev",
     "stars": 1,
-    "pushed": "2026-12-21T23:26:47Z",
+    "pushed": "2026-12-23T02:34:37Z",
     "featured": false
   },
   {
@@ -408,26 +408,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "diomano",
-    "name": "diomano",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/diomano",
-    "live": "https://diomano.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-22T08:33:12Z",
-    "featured": false
-  },
-  {
     "id": "metropolis",
     "name": "metropolis",
     "owner": "amigo-labs",
@@ -444,7 +424,27 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/metropolis",
     "live": "https://metropolis.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-22T00:03:49Z",
+    "pushed": "2026-12-23T10:36:10Z",
+    "featured": false
+  },
+  {
+    "id": "diomano",
+    "name": "diomano",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/diomano",
+    "live": "https://diomano.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-23T08:39:19Z",
     "featured": false
   },
   {
@@ -464,7 +464,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/clove",
     "live": "https://clove.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-21T09:54:36Z",
+    "pushed": "2026-12-22T22:23:38Z",
     "featured": false
   },
   {
