@@ -180,7 +180,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/pincel",
     "live": "https://pincel.amigo-labs.dev",
     "stars": 7,
-    "pushed": "2026-12-17T02:29:50Z",
+    "pushed": "2026-12-24T02:24:22Z",
     "featured": false
   },
   {
