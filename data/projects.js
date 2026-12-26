@@ -118,7 +118,7 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/HamsterFlight",
     "live": "https://hamsterflight.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-12-23T08:24:00Z",
+    "pushed": "2026-12-25T18:46:33Z",
     "featured": false
   },
   {
@@ -138,7 +138,7 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/Minispiele",
     "live": "https://minispiele.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-12-10T15:25:14Z",
+    "pushed": "2026-12-25T18:43:30Z",
     "featured": false
   },
   {
@@ -158,7 +158,7 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/Tonspur",
     "live": "https://tonspur.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-09-22T22:16:51Z",
+    "pushed": "2026-12-25T18:39:40Z",
     "featured": false
   },
   {
@@ -180,7 +180,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/pincel",
     "live": "https://pincel.amigo-labs.dev",
     "stars": 7,
-    "pushed": "2026-12-24T02:24:22Z",
+    "pushed": "2026-12-25T19:51:51Z",
     "featured": false
   },
   {
@@ -220,9 +220,9 @@ window.PROJECTS = [
       "Rust"
     ],
     "repo": "https://github.com/amigo-labs/native",
-    "live": "https://native.amigo-labs.dev",
+    "live": "https://amigo-labs.dev/native",
     "stars": 1,
-    "pushed": "2026-12-23T02:34:37Z",
+    "pushed": "2026-12-25T23:53:34Z",
     "featured": false
   },
   {
@@ -243,7 +243,7 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/Codes",
     "live": "https://codes.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-12-10T15:06:00Z",
+    "pushed": "2026-12-25T18:39:59Z",
     "featured": false
   },
   {
@@ -263,7 +263,7 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/web-base",
     "live": null,
     "stars": 0,
-    "pushed": "2026-10-21T19:08:49Z",
+    "pushed": "2026-12-25T18:38:44Z",
     "featured": false
   },
   {
@@ -288,43 +288,23 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "ErinnerMich",
-    "name": "ErinnerMich",
+    "id": "Hausverwaltung",
+    "name": "Hausverwaltung",
     "owner": "daniel-rck",
     "page": "",
     "category": "apps",
-    "emoji": "🔔",
+    "emoji": "🏠",
     "desc": {
-      "de": "Für wiederkehrende Erinnerungen und Gewohnheiten",
-      "en": "For recurring reminders and habit tracking"
+      "de": "Für private Vermieter kleiner Mehrfamilienhäuser",
+      "en": "For private landlords managing small multi-unit properties"
     },
     "tech": [
       "PWA"
     ],
-    "repo": "https://github.com/daniel-rck/ErinnerMich",
-    "live": "https://erinnermich.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-10T15:06:59Z",
-    "featured": false
-  },
-  {
-    "id": "Zeiterfassung",
-    "name": "Zeiterfassung",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "⏱️",
-    "desc": {
-      "de": "Für die persönliche Arbeitszeiterfassung",
-      "en": "For personal work-time tracking"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Zeiterfassung",
-    "live": "https://zeiterfassung.daniel-rck.workers.dev/",
-    "stars": 0,
-    "pushed": "2026-12-10T15:06:27Z",
+    "repo": "https://github.com/daniel-rck/Hausverwaltung",
+    "live": "https://hausverwaltung.daniel-rck.workers.dev",
+    "stars": 1,
+    "pushed": "2026-12-25T18:47:31Z",
     "featured": false
   },
   {
@@ -344,47 +324,7 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/Pizzateig",
     "live": "https://pizzateig.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-12-10T15:06:10Z",
-    "featured": false
-  },
-  {
-    "id": "Tennisturnier",
-    "name": "Tennisturnier",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🎾",
-    "desc": {
-      "de": "Für kleine Tennisturniere",
-      "en": "For running small tennis tournaments"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Tennisturnier",
-    "live": "https://tennisturnier.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-10T15:04:53Z",
-    "featured": false
-  },
-  {
-    "id": "Hausverwaltung",
-    "name": "Hausverwaltung",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🏠",
-    "desc": {
-      "de": "Für private Vermieter kleiner Mehrfamilienhäuser",
-      "en": "For private landlords managing small multi-unit properties"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Hausverwaltung",
-    "live": "https://hausverwaltung.daniel-rck.workers.dev",
-    "stars": 1,
-    "pushed": "2026-10-08T07:46:53Z",
+    "pushed": "2026-12-25T18:42:58Z",
     "featured": false
   },
   {
@@ -404,7 +344,187 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/Tankzettel",
     "live": "https://tankzettel.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-09-22T21:40:11Z",
+    "pushed": "2026-12-25T18:42:27Z",
+    "featured": false
+  },
+  {
+    "id": "Tennisturnier",
+    "name": "Tennisturnier",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🎾",
+    "desc": {
+      "de": "Für kleine Tennisturniere",
+      "en": "For running small tennis tournaments"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Tennisturnier",
+    "live": "https://tennisturnier.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-25T18:42:00Z",
+    "featured": false
+  },
+  {
+    "id": "ErinnerMich",
+    "name": "ErinnerMich",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🔔",
+    "desc": {
+      "de": "Für wiederkehrende Erinnerungen und Gewohnheiten",
+      "en": "For recurring reminders and habit tracking"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/ErinnerMich",
+    "live": "https://erinnermich.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-25T18:41:04Z",
+    "featured": false
+  },
+  {
+    "id": "Zeiterfassung",
+    "name": "Zeiterfassung",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "⏱️",
+    "desc": {
+      "de": "Für die persönliche Arbeitszeiterfassung",
+      "en": "For personal work-time tracking"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Zeiterfassung",
+    "live": "https://zeiterfassung.daniel-rck.workers.dev/",
+    "stars": 0,
+    "pushed": "2026-12-25T18:39:10Z",
+    "featured": false
+  },
+  {
+    "id": "arrakis-citizen-hulud",
+    "name": "arrakis-citizen-hulud",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "Dune meets Giants: Citizen Kabuto. Asymmetric 3D multiplayer.",
+      "en": "Dune meets Giants: Citizen Kabuto. Asymmetric 3D multiplayer."
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/arrakis-citizen-hulud",
+    "live": "https://arrakis.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-26T10:28:37Z",
+    "featured": false
+  },
+  {
+    "id": "website",
+    "name": "website",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/website",
+    "live": "https://amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-25T23:47:17Z",
+    "featured": false
+  },
+  {
+    "id": "blinzel",
+    "name": "blinzel",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/blinzel",
+    "live": "https://amigo-labs.dev/blinzel",
+    "stars": 0,
+    "pushed": "2026-12-25T19:52:26Z",
+    "featured": false
+  },
+  {
+    "id": "krake",
+    "name": "krake",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/krake",
+    "live": "https://amigo-labs.dev/krake",
+    "stars": 0,
+    "pushed": "2026-12-25T18:49:55Z",
+    "featured": false
+  },
+  {
+    "id": "Malbuch",
+    "name": "Malbuch",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/daniel-rck/Malbuch",
+    "live": "https://malbuch.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-25T18:44:28Z",
+    "featured": false
+  },
+  {
+    "id": "Tiere",
+    "name": "Tiere",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/daniel-rck/Tiere",
+    "live": "https://tiere.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-25T18:41:27Z",
     "featured": false
   },
   {
@@ -468,106 +588,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "krake",
-    "name": "krake",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/krake",
-    "live": "https://amigo-labs.dev/krake",
-    "stars": 0,
-    "pushed": "2026-12-17T00:09:12Z",
-    "featured": false
-  },
-  {
-    "id": "website",
-    "name": "website",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/website",
-    "live": "https://amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-15T03:19:44Z",
-    "featured": false
-  },
-  {
-    "id": "blinzel",
-    "name": "blinzel",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/blinzel",
-    "live": "https://amigo-labs.dev/blinzel",
-    "stars": 0,
-    "pushed": "2026-12-11T09:13:07Z",
-    "featured": false
-  },
-  {
-    "id": "Tiere",
-    "name": "Tiere",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/daniel-rck/Tiere",
-    "live": "https://tiere.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-11-03T07:26:29Z",
-    "featured": false
-  },
-  {
-    "id": "Malbuch",
-    "name": "Malbuch",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/daniel-rck/Malbuch",
-    "live": "https://malbuch.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-10-22T19:44:14Z",
-    "featured": false
-  },
-  {
     "id": "sofarr",
     "name": "sofarr",
     "owner": "amigo-labs",
@@ -584,7 +604,47 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/sofarr",
     "live": null,
     "stars": 0,
-    "pushed": "2026-12-14T13:53:57Z",
+    "pushed": "2026-12-25T18:39:35Z",
+    "featured": false
+  },
+  {
+    "id": "skills",
+    "name": "skills",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "JavaScript"
+    ],
+    "repo": "https://github.com/amigo-labs/skills",
+    "live": null,
+    "stars": 0,
+    "pushed": "2026-12-25T18:37:23Z",
+    "featured": false
+  },
+  {
+    "id": "trommel",
+    "name": "trommel",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/trommel",
+    "live": null,
+    "stars": 0,
+    "pushed": "2026-12-25T18:35:27Z",
     "featured": false
   },
   {
@@ -605,46 +665,6 @@ window.PROJECTS = [
     "live": null,
     "stars": 0,
     "pushed": "2026-12-10T15:15:16Z",
-    "featured": false
-  },
-  {
-    "id": "trommel",
-    "name": "trommel",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/trommel",
-    "live": null,
-    "stars": 0,
-    "pushed": "2026-12-08T07:43:05Z",
-    "featured": false
-  },
-  {
-    "id": "skills",
-    "name": "skills",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "JavaScript"
-    ],
-    "repo": "https://github.com/amigo-labs/skills",
-    "live": null,
-    "stars": 0,
-    "pushed": "2026-11-27T09:08:31Z",
     "featured": false
   }
 ];
