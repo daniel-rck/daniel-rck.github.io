@@ -200,7 +200,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/werft",
     "live": null,
     "stars": 4,
-    "pushed": "2026-12-19T13:12:41Z",
+    "pushed": "2026-12-26T13:12:44Z",
     "featured": false
   },
   {
@@ -222,7 +222,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/native",
     "live": "https://amigo-labs.dev/native",
     "stars": 1,
-    "pushed": "2026-12-25T23:53:34Z",
+    "pushed": "2026-12-26T19:03:41Z",
     "featured": false
   },
   {
@@ -424,7 +424,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/arrakis-citizen-hulud",
     "live": "https://arrakis.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-26T10:28:37Z",
+    "pushed": "2026-12-26T23:24:35Z",
     "featured": false
   },
   {
@@ -444,7 +444,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/website",
     "live": "https://amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-25T23:47:17Z",
+    "pushed": "2026-12-26T22:27:59Z",
     "featured": false
   },
   {
@@ -585,6 +585,26 @@ window.PROJECTS = [
     "live": "https://clove.amigo-labs.dev",
     "stars": 0,
     "pushed": "2026-12-22T22:23:38Z",
+    "featured": false
+  },
+  {
+    "id": "TrainRC",
+    "name": "TrainRC",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "Java"
+    ],
+    "repo": "https://github.com/daniel-rck/TrainRC",
+    "live": null,
+    "stars": 0,
+    "pushed": "2026-12-26T23:08:16Z",
     "featured": false
   },
   {
