@@ -179,7 +179,7 @@ window.PROJECTS = [
     ],
     "repo": "https://github.com/amigo-labs/pincel",
     "live": "https://pincel.amigo-labs.dev",
-    "stars": 7,
+    "stars": 8,
     "pushed": "2026-12-25T19:51:51Z",
     "featured": false
   },
@@ -408,6 +408,26 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "clove",
+    "name": "clove",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/clove",
+    "live": "https://clove.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-28T09:54:28Z",
+    "featured": false
+  },
+  {
     "id": "arrakis-citizen-hulud",
     "name": "arrakis-citizen-hulud",
     "owner": "amigo-labs",
@@ -424,7 +444,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/arrakis-citizen-hulud",
     "live": "https://arrakis.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-26T23:24:35Z",
+    "pushed": "2026-12-27T12:33:32Z",
     "featured": false
   },
   {
@@ -568,26 +588,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "clove",
-    "name": "clove",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/clove",
-    "live": "https://clove.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-22T22:23:38Z",
-    "featured": false
-  },
-  {
     "id": "TrainRC",
     "name": "TrainRC",
     "owner": "daniel-rck",
@@ -604,7 +604,7 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/TrainRC",
     "live": null,
     "stars": 0,
-    "pushed": "2026-12-26T23:08:16Z",
+    "pushed": "2026-12-27T14:43:33Z",
     "featured": false
   },
   {
