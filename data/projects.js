@@ -222,7 +222,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/native",
     "live": "https://amigo-labs.dev/native",
     "stars": 1,
-    "pushed": "2026-12-26T19:03:41Z",
+    "pushed": "2026-12-29T00:01:46Z",
     "featured": false
   },
   {
@@ -408,8 +408,8 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "clove",
-    "name": "clove",
+    "id": "website",
+    "name": "website",
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "other",
@@ -421,10 +421,10 @@ window.PROJECTS = [
     "tech": [
       "TypeScript"
     ],
-    "repo": "https://github.com/amigo-labs/clove",
-    "live": "https://clove.amigo-labs.dev",
+    "repo": "https://github.com/amigo-labs/website",
+    "live": "https://amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-28T09:54:28Z",
+    "pushed": "2026-12-29T00:31:35Z",
     "featured": false
   },
   {
@@ -444,12 +444,32 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/arrakis-citizen-hulud",
     "live": "https://arrakis.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-27T12:33:32Z",
+    "pushed": "2026-12-28T23:14:29Z",
     "featured": false
   },
   {
-    "id": "website",
-    "name": "website",
+    "id": "ZugFunk",
+    "name": "ZugFunk",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "HTML"
+    ],
+    "repo": "https://github.com/daniel-rck/ZugFunk",
+    "live": "https://zugfunk.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-28T22:55:08Z",
+    "featured": false
+  },
+  {
+    "id": "clove",
+    "name": "clove",
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "other",
@@ -461,10 +481,10 @@ window.PROJECTS = [
     "tech": [
       "TypeScript"
     ],
-    "repo": "https://github.com/amigo-labs/website",
-    "live": "https://amigo-labs.dev",
+    "repo": "https://github.com/amigo-labs/clove",
+    "live": "https://clove.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-26T22:27:59Z",
+    "pushed": "2026-12-28T09:54:28Z",
     "featured": false
   },
   {
@@ -585,26 +605,6 @@ window.PROJECTS = [
     "live": "https://diomano.amigo-labs.dev",
     "stars": 0,
     "pushed": "2026-12-23T08:39:19Z",
-    "featured": false
-  },
-  {
-    "id": "TrainRC",
-    "name": "TrainRC",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Java"
-    ],
-    "repo": "https://github.com/daniel-rck/TrainRC",
-    "live": null,
-    "stars": 0,
-    "pushed": "2026-12-27T14:43:33Z",
     "featured": false
   },
   {
