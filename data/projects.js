@@ -118,7 +118,7 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/HamsterFlight",
     "live": "https://hamsterflight.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-12-25T18:46:33Z",
+    "pushed": "2026-12-30T08:23:15Z",
     "featured": false
   },
   {
@@ -408,6 +408,26 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "metropolis",
+    "name": "metropolis",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "other",
+    "emoji": "✨",
+    "desc": {
+      "de": "",
+      "en": ""
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/metropolis",
+    "live": "https://metropolis.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-30T10:35:30Z",
+    "featured": false
+  },
+  {
     "id": "website",
     "name": "website",
     "owner": "amigo-labs",
@@ -565,26 +585,6 @@ window.PROJECTS = [
     "live": "https://tiere.daniel-rck.workers.dev",
     "stars": 0,
     "pushed": "2026-12-25T18:41:27Z",
-    "featured": false
-  },
-  {
-    "id": "metropolis",
-    "name": "metropolis",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/metropolis",
-    "live": "https://metropolis.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-23T10:36:10Z",
     "featured": false
   },
   {
