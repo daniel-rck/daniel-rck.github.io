@@ -101,27 +101,6 @@ window.PAGES = [
 
 window.PROJECTS = [
   {
-    "id": "metropolis",
-    "name": "metropolis",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "games",
-    "emoji": "🏙️",
-    "desc": {
-      "de": "Browser-Hommage an Future Cop: Precinct Assault, ein Proto-MOBA",
-      "en": "Browser-based Future Cop: Precinct Assault homage, a proto-MOBA"
-    },
-    "tech": [
-      "Three.js",
-      "Cloudflare"
-    ],
-    "repo": "https://github.com/amigo-labs/metropolis",
-    "live": "https://metropolis.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-31T11:57:14Z",
-    "featured": false
-  },
-  {
     "id": "clove",
     "name": "clove",
     "owner": "amigo-labs",
@@ -139,7 +118,28 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/clove",
     "live": "https://clove.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-31T11:52:48Z",
+    "pushed": "2026-12-31T12:04:45Z",
+    "featured": false
+  },
+  {
+    "id": "metropolis",
+    "name": "metropolis",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "games",
+    "emoji": "🏙️",
+    "desc": {
+      "de": "Browser-Hommage an Future Cop: Precinct Assault, ein Proto-MOBA",
+      "en": "Browser-based Future Cop: Precinct Assault homage, a proto-MOBA"
+    },
+    "tech": [
+      "Three.js",
+      "Cloudflare"
+    ],
+    "repo": "https://github.com/amigo-labs/metropolis",
+    "live": "https://metropolis.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-31T12:02:49Z",
     "featured": false
   },
   {
@@ -306,7 +306,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/werft",
     "live": null,
     "stars": 4,
-    "pushed": "2026-12-26T13:12:44Z",
+    "pushed": "2026-12-31T12:03:17Z",
     "featured": false
   },
   {
@@ -330,6 +330,27 @@ window.PROJECTS = [
     "live": null,
     "stars": 0,
     "pushed": "2026-12-25T18:35:27Z",
+    "featured": false
+  },
+  {
+    "id": "Codes",
+    "name": "Codes",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "dev",
+    "emoji": "🔣",
+    "desc": {
+      "de": "Barcodes und QR-Codes scannen und erstellen",
+      "en": "Scan and create barcodes and QR codes"
+    },
+    "tech": [
+      "PWA",
+      "WASM"
+    ],
+    "repo": "https://github.com/daniel-rck/Codes",
+    "live": "https://codes.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-31T12:12:11Z",
     "featured": false
   },
   {
@@ -393,27 +414,6 @@ window.PROJECTS = [
     "live": "https://amigo-labs.dev/krake",
     "stars": 0,
     "pushed": "2026-12-25T18:49:55Z",
-    "featured": false
-  },
-  {
-    "id": "Codes",
-    "name": "Codes",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "dev",
-    "emoji": "🔣",
-    "desc": {
-      "de": "Barcodes und QR-Codes scannen und erstellen",
-      "en": "Scan and create barcodes and QR codes"
-    },
-    "tech": [
-      "PWA",
-      "WASM"
-    ],
-    "repo": "https://github.com/daniel-rck/Codes",
-    "live": "https://codes.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-25T18:39:59Z",
     "featured": false
   },
   {
@@ -499,6 +499,106 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "Hausverwaltung",
+    "name": "Hausverwaltung",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🏠",
+    "desc": {
+      "de": "Für private Vermieter kleiner Mehrfamilienhäuser",
+      "en": "For private landlords managing small multi-unit properties"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Hausverwaltung",
+    "live": "https://hausverwaltung.daniel-rck.workers.dev",
+    "stars": 1,
+    "pushed": "2026-12-31T12:13:42Z",
+    "featured": false
+  },
+  {
+    "id": "Malbuch",
+    "name": "Malbuch",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🖍️",
+    "desc": {
+      "de": "Malbuch für Kinder von 3 bis 8 Jahren, das nie über die Linien malt",
+      "en": "Colouring book for children aged 3 to 8 that never paints over the lines"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Malbuch",
+    "live": "https://malbuch.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-31T12:11:14Z",
+    "featured": false
+  },
+  {
+    "id": "Zeiterfassung",
+    "name": "Zeiterfassung",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "⏱️",
+    "desc": {
+      "de": "Für die persönliche Arbeitszeiterfassung",
+      "en": "For personal work-time tracking"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Zeiterfassung",
+    "live": "https://zeiterfassung.daniel-rck.workers.dev/",
+    "stars": 0,
+    "pushed": "2026-12-31T12:10:33Z",
+    "featured": false
+  },
+  {
+    "id": "ZugFunk",
+    "name": "ZugFunk",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🚂",
+    "desc": {
+      "de": "Steuert den LEGO-DUPLO-Zug per Bluetooth, gemacht für Kleinkinder",
+      "en": "Control a LEGO DUPLO train over Bluetooth, made for toddlers"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/ZugFunk",
+    "live": "https://zugfunk.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-31T12:08:39Z",
+    "featured": false
+  },
+  {
+    "id": "Tennisturnier",
+    "name": "Tennisturnier",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🎾",
+    "desc": {
+      "de": "Für kleine Tennisturniere",
+      "en": "For running small tennis tournaments"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Tennisturnier",
+    "live": "https://tennisturnier.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-31T12:03:23Z",
+    "featured": false
+  },
+  {
     "id": "ErinnerMich",
     "name": "ErinnerMich",
     "owner": "daniel-rck",
@@ -519,86 +619,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "Tennisturnier",
-    "name": "Tennisturnier",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🎾",
-    "desc": {
-      "de": "Für kleine Tennisturniere",
-      "en": "For running small tennis tournaments"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Tennisturnier",
-    "live": "https://tennisturnier.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-31T11:54:58Z",
-    "featured": false
-  },
-  {
-    "id": "Zeiterfassung",
-    "name": "Zeiterfassung",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "⏱️",
-    "desc": {
-      "de": "Für die persönliche Arbeitszeiterfassung",
-      "en": "For personal work-time tracking"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Zeiterfassung",
-    "live": "https://zeiterfassung.daniel-rck.workers.dev/",
-    "stars": 0,
-    "pushed": "2026-12-31T11:54:54Z",
-    "featured": false
-  },
-  {
-    "id": "ZugFunk",
-    "name": "ZugFunk",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🚂",
-    "desc": {
-      "de": "Steuert den LEGO-DUPLO-Zug per Bluetooth, gemacht für Kleinkinder",
-      "en": "Control a LEGO DUPLO train over Bluetooth, made for toddlers"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/ZugFunk",
-    "live": "https://zugfunk.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-31T11:46:56Z",
-    "featured": false
-  },
-  {
-    "id": "Hausverwaltung",
-    "name": "Hausverwaltung",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🏠",
-    "desc": {
-      "de": "Für private Vermieter kleiner Mehrfamilienhäuser",
-      "en": "For private landlords managing small multi-unit properties"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Hausverwaltung",
-    "live": "https://hausverwaltung.daniel-rck.workers.dev",
-    "stars": 1,
-    "pushed": "2026-12-31T11:44:51Z",
-    "featured": false
-  },
-  {
     "id": "blinzel",
     "name": "blinzel",
     "owner": "amigo-labs",
@@ -616,26 +636,6 @@ window.PROJECTS = [
     "live": "https://amigo-labs.dev/blinzel",
     "stars": 0,
     "pushed": "2026-12-25T19:52:26Z",
-    "featured": false
-  },
-  {
-    "id": "Malbuch",
-    "name": "Malbuch",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🖍️",
-    "desc": {
-      "de": "Malbuch für Kinder von 3 bis 8 Jahren, das nie über die Linien malt",
-      "en": "Colouring book for children aged 3 to 8 that never paints over the lines"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Malbuch",
-    "live": "https://malbuch.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-25T18:44:28Z",
     "featured": false
   },
   {
