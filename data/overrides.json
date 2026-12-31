@@ -1,5 +1,5 @@
 {
-  "amigo-engine": {
+  "werft": {
     "emoji": "🎮",
     "category": "creative",
     "tech": ["Rust"],
@@ -8,13 +8,13 @@
       "de": "2D-Pixel-Art-Game-Engine in Rust"
     }
   },
-  "amigo-pincel": {
+  "pincel": {
     "emoji": "🎨",
     "category": "creative",
     "tech": ["Svelte", "Rust", "PWA", "Tauri"],
     "desc": {
-      "en": "Pixel art editor, in the browser and on the desktop",
-      "de": "Pixel-Art-Editor, im Browser und auf dem Desktop"
+      "en": "Pixel art and image editor, in the browser and on the desktop",
+      "de": "Pixel-Art- und Bildeditor, im Browser und auf dem Desktop"
     }
   },
   "amigo-fineliner": {
@@ -26,7 +26,7 @@
       "de": "Raster-Malprogramm, inspiriert von Paint.NET und rs-paint"
     }
   },
-  "amigo-trommel": {
+  "trommel": {
     "emoji": "🥁",
     "category": "creative",
     "tech": ["Svelte", "Rust", "PWA", "Tauri"],
@@ -35,7 +35,7 @@
       "de": "Game-Audio-Werkzeug mit sample-basierten Stimmen und Strudel-Patterns"
     }
   },
-  "amigo-downloader": {
+  "krake": {
     "emoji": "⬇️",
     "category": "dev",
     "tech": ["Rust", "Tauri"],
@@ -44,7 +44,7 @@
       "de": "Plattformübergreifender Download-Manager"
     }
   },
-  "amigo-native": {
+  "native": {
     "emoji": "📦",
     "category": "dev",
     "tech": ["Rust", "WASM", "Node"],
@@ -53,7 +53,7 @@
       "de": "Native Node.js-Pakete auf Rust-Basis, dazu WASM für den Browser"
     }
   },
-  "amigo-diomano": {
+  "diomano": {
     "emoji": "🌋",
     "category": "games",
     "tech": ["Rust", "WASM", "Three.js"],
@@ -70,7 +70,7 @@
       "de": "Screenshot-Werkzeug nach Vorbild von Greenshot: aufnehmen, markieren, teilen"
     }
   },
-  "amigo-metropolis": {
+  "metropolis": {
     "emoji": "🏙️",
     "category": "games",
     "tech": ["Three.js", "Cloudflare"],
@@ -193,6 +193,96 @@
     "desc": {
       "en": "Shared tooling, templates and conventions for my web apps",
       "de": "Gemeinsames Tooling, Vorlagen und Konventionen für meine Web-Apps"
+    }
+  },
+  "clove": {
+    "emoji": "🕊️",
+    "category": "games",
+    "tech": ["TypeScript", "Three.js"],
+    "desc": {
+      "en": "Browser port of the arcade shooters DOVE and DoveZ",
+      "de": "Browser-Portierung der Arcade-Shooter DOVE und DoveZ"
+    }
+  },
+  "arrakis-citizen-hulud": {
+    "emoji": "🪱",
+    "category": "games",
+    "tech": ["TypeScript", "Three.js"],
+    "desc": {
+      "en": "Asymmetric 3D multiplayer: one giant sandworm against Harkonnen and Fremen",
+      "de": "Asymmetrischer 3D-Mehrspieler: ein riesiger Sandwurm gegen Harkonnen und Fremen"
+    }
+  },
+  "threadwalker": {
+    "emoji": "🧵",
+    "category": "games",
+    "tech": ["Rust"],
+    "desc": {
+      "en": "Pixel art adventure in 13 worlds, each in a different genre",
+      "de": "Pixel-Art-Abenteuer in 13 Welten, jede in einem anderen Genre"
+    }
+  },
+  "blinzel": {
+    "emoji": "👁️",
+    "category": "apps",
+    "tech": ["Rust"],
+    "desc": {
+      "en": "Fast image viewer for Windows, macOS and Linux",
+      "de": "Schneller Bildbetrachter für Windows, macOS und Linux"
+    }
+  },
+  "sofarr": {
+    "emoji": "🛋️",
+    "category": "dev",
+    "tech": ["Rust", "Svelte"],
+    "desc": {
+      "en": "One lightweight service that manages movies and TV shows",
+      "de": "Ein schlanker Dienst, der Filme und Serien verwaltet"
+    }
+  },
+  "skills": {
+    "emoji": "🧠",
+    "category": "dev",
+    "tech": ["JavaScript"],
+    "desc": {
+      "en": "Shared agent skills and the tooling that keeps them in sync across repositories",
+      "de": "Gemeinsame Agent-Skills samt Werkzeug, das sie in allen Repos aktuell hält"
+    }
+  },
+  "website": {
+    "emoji": "🌐",
+    "category": "dev",
+    "tech": ["TypeScript"],
+    "desc": {
+      "en": "The amigo-labs website, built from each project's own data",
+      "de": "Die Website von amigo-labs, gebaut aus den Daten der Projekte"
+    }
+  },
+  "Malbuch": {
+    "emoji": "🖍️",
+    "category": "apps",
+    "tech": ["PWA"],
+    "desc": {
+      "en": "Colouring book for children aged 3 to 8 that never paints over the lines",
+      "de": "Malbuch für Kinder von 3 bis 8 Jahren, das nie über die Linien malt"
+    }
+  },
+  "Tiere": {
+    "emoji": "🦁",
+    "category": "apps",
+    "tech": ["PWA"],
+    "desc": {
+      "en": "Animal photos and sounds for children",
+      "de": "Tierfotos und Tierlaute für Kinder"
+    }
+  },
+  "ZugFunk": {
+    "emoji": "🚂",
+    "category": "apps",
+    "tech": ["PWA"],
+    "desc": {
+      "en": "Control a LEGO DUPLO train over Bluetooth, made for toddlers",
+      "de": "Steuert den LEGO-DUPLO-Zug per Bluetooth, gemacht für Kleinkinder"
     }
   }
 }

@@ -49,23 +49,23 @@
     "homepage": "https://pizzateig.daniel-rck.workers.dev"
   },
 
-  "amigo-labs/amigo-metropolis": {
+  "amigo-labs/metropolis": {
     "description": "Browser arena strategy-action game, a homage to Future Cop: L.A.P.D.'s Precinct Assault — solo vs. AI and online 1v1",
     "topics": ["game", "browser-game", "moba", "strategy", "threejs", "typescript", "cloudflare-workers"]
   },
-  "amigo-labs/amigo-diomano": {
+  "amigo-labs/diomano": {
     "description": "Browser 1v1 god game on a spherical planet — reshape the terrain, your people do the rest",
     "topics": ["game", "browser-game", "god-game", "rust", "wasm", "threejs"]
   },
-  "amigo-labs/amigo-clove": {
+  "amigo-labs/clove": {
     "description": "Browser port of the German arcade shooters DOVE and DoveZ – The Second Wave",
     "topics": ["game", "browser-game", "typescript"]
   },
-  "amigo-labs/amigo-engine": {
+  "amigo-labs/werft": {
     "description": "A pixel-art game engine with built-in editor, AI asset generation, and algorithmic chiptune music.",
     "topics": ["game-engine", "gamedev", "pixel-art", "editor", "rust"]
   },
-  "amigo-labs/amigo-pincel": {
+  "amigo-labs/pincel": {
     "description": "Pixel art editor for the browser and the desktop",
     "topics": ["pixel-art", "editor", "rust", "svelte", "tauri", "pwa"]
   },
@@ -73,11 +73,11 @@
     "description": "Raster paint app inspired by Paint.NET and rs-paint",
     "topics": ["paint", "editor", "rust"]
   },
-  "amigo-labs/amigo-trommel": {
+  "amigo-labs/trommel": {
     "description": "Game audio authoring: sample-based voices and Strudel patterns, built for the amigo engine",
     "topics": ["audio", "music", "gamedev", "strudel", "rust", "svelte", "tauri"]
   },
-  "amigo-labs/amigo-downloader": {
+  "amigo-labs/krake": {
     "description": "Fast, modular download manager in Rust — HTTP, Usenet, HLS/DASH, TypeScript plugins, web UI and native apps",
     "topics": ["download-manager", "cli", "usenet", "rust", "svelte", "tauri"]
   },
@@ -85,7 +85,7 @@
     "description": "Screenshot tool in the spirit of Greenshot — capture a region, window or screen, annotate, share",
     "topics": ["screenshot", "screen-capture", "annotation"]
   },
-  "amigo-labs/amigo-native": {
+  "amigo-labs/native": {
     "description": "Rust-powered native Node.js packages, plus WASM for the browser",
     "topics": ["nodejs", "library", "rust", "wasm"]
   }

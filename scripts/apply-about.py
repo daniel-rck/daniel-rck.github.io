@@ -12,7 +12,7 @@ workflow token does not have, so this runs locally through an authenticated
 
     python3 scripts/apply-about.py            # dry run, shows what would change
     python3 scripts/apply-about.py --apply    # write it
-    python3 scripts/apply-about.py --apply amigo-labs/amigo-trommel   # just one
+    python3 scripts/apply-about.py --apply amigo-labs/trommel   # just one
 """
 import json, os, subprocess, sys
 
