@@ -73,12 +73,12 @@
   function ago(iso) {
     if (!iso || !window.Intl || !Intl.RelativeTimeFormat) return null;
     var diff = new Date(iso).getTime() - Date.now();
-    var fmt = new Intl.RelativeTimeFormat(lang, { numeric: "auto" });
+    var fmt = new Intl.RelativeTimeFormat(lang, { numeric: "always" });
     for (var i = 0; i < UNITS.length; i++) {
-      var n = Math.round(diff / UNITS[i][1]);
+      var n = Math.trunc(diff / UNITS[i][1]);
       if (Math.abs(n) >= 1) return fmt.format(n, UNITS[i][0]);
     }
-    return fmt.format(0, "hour");
+    return new Intl.RelativeTimeFormat(lang, { numeric: "auto" }).format(0, "day");
   }
 
   function link(cls, text, href) {
