@@ -101,6 +101,48 @@ window.PAGES = [
 
 window.PROJECTS = [
   {
+    "id": "metropolis",
+    "name": "metropolis",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "games",
+    "emoji": "🏙️",
+    "desc": {
+      "de": "Browser-Hommage an Future Cop: Precinct Assault, ein Proto-MOBA",
+      "en": "Browser-based Future Cop: Precinct Assault homage, a proto-MOBA"
+    },
+    "tech": [
+      "Three.js",
+      "Cloudflare"
+    ],
+    "repo": "https://github.com/amigo-labs/metropolis",
+    "live": "https://metropolis.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-31T11:57:14Z",
+    "featured": false
+  },
+  {
+    "id": "clove",
+    "name": "clove",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "games",
+    "emoji": "🕊️",
+    "desc": {
+      "de": "Browser-Portierung der Arcade-Shooter DOVE und DoveZ",
+      "en": "Browser port of the arcade shooters DOVE and DoveZ"
+    },
+    "tech": [
+      "TypeScript",
+      "Three.js"
+    ],
+    "repo": "https://github.com/amigo-labs/clove",
+    "live": "https://clove.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-31T11:52:48Z",
+    "featured": false
+  },
+  {
     "id": "HamsterFlight",
     "name": "HamsterFlight",
     "owner": "daniel-rck",
@@ -119,6 +161,27 @@ window.PROJECTS = [
     "live": "https://hamsterflight.daniel-rck.workers.dev",
     "stars": 0,
     "pushed": "2026-12-30T08:23:15Z",
+    "featured": false
+  },
+  {
+    "id": "arrakis-citizen-hulud",
+    "name": "arrakis-citizen-hulud",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "games",
+    "emoji": "🪱",
+    "desc": {
+      "de": "Asymmetrischer 3D-Mehrspieler: ein riesiger Sandwurm gegen Harkonnen und Fremen",
+      "en": "Asymmetric 3D multiplayer: one giant sandworm against Harkonnen and Fremen"
+    },
+    "tech": [
+      "TypeScript",
+      "Three.js"
+    ],
+    "repo": "https://github.com/amigo-labs/arrakis-citizen-hulud",
+    "live": "https://arrakis.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-28T23:14:29Z",
     "featured": false
   },
   {
@@ -162,6 +225,48 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "diomano",
+    "name": "diomano",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "games",
+    "emoji": "🌋",
+    "desc": {
+      "de": "1-gegen-1-Götterspiel auf einem Kugelplaneten — du formst das Land, dein Volk erledigt den Rest",
+      "en": "1v1 god game on a spherical planet — you shape the land, your people do the rest"
+    },
+    "tech": [
+      "Rust",
+      "WASM",
+      "Three.js"
+    ],
+    "repo": "https://github.com/amigo-labs/diomano",
+    "live": "https://diomano.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-23T08:39:19Z",
+    "featured": false
+  },
+  {
+    "id": "threadwalker",
+    "name": "threadwalker",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "games",
+    "emoji": "🧵",
+    "desc": {
+      "de": "Pixel-Art-Abenteuer in 13 Welten, jede in einem anderen Genre",
+      "en": "Pixel art adventure in 13 worlds, each in a different genre"
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/threadwalker",
+    "live": null,
+    "stars": 0,
+    "pushed": "2026-12-10T15:15:16Z",
+    "featured": false
+  },
+  {
     "id": "pincel",
     "name": "pincel",
     "owner": "amigo-labs",
@@ -169,18 +274,19 @@ window.PROJECTS = [
     "category": "creative",
     "emoji": "🎨",
     "desc": {
-      "de": "A pixel-art and image editor for web, windows, macos and linux",
-      "en": "A pixel-art and image editor for web, windows, macos and linux"
+      "de": "Pixel-Art- und Bildeditor, im Browser und auf dem Desktop",
+      "en": "Pixel art and image editor, in the browser and on the desktop"
     },
     "tech": [
+      "Svelte",
       "Rust",
-      "Tauri",
-      "WASM"
+      "PWA",
+      "Tauri"
     ],
     "repo": "https://github.com/amigo-labs/pincel",
     "live": "https://pincel.amigo-labs.dev",
     "stars": 8,
-    "pushed": "2026-12-25T19:51:51Z",
+    "pushed": "2026-12-31T02:27:35Z",
     "featured": false
   },
   {
@@ -189,10 +295,10 @@ window.PROJECTS = [
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "creative",
-    "emoji": "🎨",
+    "emoji": "🎮",
     "desc": {
-      "de": "A pixel-art game engine with built-in editor, AI asset generation, and algorithmic chiptune music.",
-      "en": "A pixel-art game engine with built-in editor, AI asset generation, and algorithmic chiptune music."
+      "de": "2D-Pixel-Art-Game-Engine in Rust",
+      "en": "2D pixel art game engine in Rust"
     },
     "tech": [
       "Rust"
@@ -204,25 +310,89 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "trommel",
+    "name": "trommel",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "creative",
+    "emoji": "🥁",
+    "desc": {
+      "de": "Game-Audio-Werkzeug mit sample-basierten Stimmen und Strudel-Patterns",
+      "en": "Game audio authoring with sample-based voices and Strudel patterns"
+    },
+    "tech": [
+      "Svelte",
+      "Rust",
+      "PWA",
+      "Tauri"
+    ],
+    "repo": "https://github.com/amigo-labs/trommel",
+    "live": null,
+    "stars": 0,
+    "pushed": "2026-12-25T18:35:27Z",
+    "featured": false
+  },
+  {
+    "id": "website",
+    "name": "website",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "dev",
+    "emoji": "🌐",
+    "desc": {
+      "de": "Die Website von amigo-labs, gebaut aus den Daten der Projekte",
+      "en": "The amigo-labs website, built from each project's own data"
+    },
+    "tech": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/amigo-labs/website",
+    "live": "https://amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2026-12-31T11:57:37Z",
+    "featured": false
+  },
+  {
     "id": "native",
     "name": "native",
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "dev",
-    "emoji": "🛠️",
+    "emoji": "📦",
     "desc": {
-      "de": "Rust-powered native Node.js packages",
-      "en": "Rust-powered native Node.js packages"
+      "de": "Native Node.js-Pakete auf Rust-Basis, dazu WASM für den Browser",
+      "en": "Rust-powered native Node.js packages, plus wasm for the browser"
     },
     "tech": [
-      "JavaScript",
-      "Node",
-      "Rust"
+      "Rust",
+      "WASM",
+      "Node"
     ],
     "repo": "https://github.com/amigo-labs/native",
     "live": "https://amigo-labs.dev/native",
     "stars": 1,
     "pushed": "2026-12-29T00:01:46Z",
+    "featured": false
+  },
+  {
+    "id": "krake",
+    "name": "krake",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "dev",
+    "emoji": "⬇️",
+    "desc": {
+      "de": "Plattformübergreifender Download-Manager",
+      "en": "Cross-platform download manager"
+    },
+    "tech": [
+      "Rust",
+      "Tauri"
+    ],
+    "repo": "https://github.com/amigo-labs/krake",
+    "live": "https://amigo-labs.dev/krake",
+    "stars": 0,
+    "pushed": "2026-12-25T18:49:55Z",
     "featured": false
   },
   {
@@ -263,7 +433,48 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/web-base",
     "live": null,
     "stars": 0,
-    "pushed": "2026-12-25T18:38:44Z",
+    "pushed": "2026-12-30T22:17:31Z",
+    "featured": false
+  },
+  {
+    "id": "skills",
+    "name": "skills",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "dev",
+    "emoji": "🧠",
+    "desc": {
+      "de": "Gemeinsame Agent-Skills samt Werkzeug, das sie in allen Repos aktuell hält",
+      "en": "Shared agent skills and the tooling that keeps them in sync across repositories"
+    },
+    "tech": [
+      "JavaScript"
+    ],
+    "repo": "https://github.com/amigo-labs/skills",
+    "live": null,
+    "stars": 0,
+    "pushed": "2026-12-30T22:16:13Z",
+    "featured": false
+  },
+  {
+    "id": "sofarr",
+    "name": "sofarr",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "dev",
+    "emoji": "🛋️",
+    "desc": {
+      "de": "Ein schlanker Dienst, der Filme und Serien verwaltet",
+      "en": "One lightweight service that manages movies and TV shows"
+    },
+    "tech": [
+      "Rust",
+      "Svelte"
+    ],
+    "repo": "https://github.com/amigo-labs/sofarr",
+    "live": null,
+    "stars": 0,
+    "pushed": "2026-12-25T18:39:35Z",
     "featured": false
   },
   {
@@ -288,6 +499,86 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "ErinnerMich",
+    "name": "ErinnerMich",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🔔",
+    "desc": {
+      "de": "Für wiederkehrende Erinnerungen und Gewohnheiten",
+      "en": "For recurring reminders and habit tracking"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/ErinnerMich",
+    "live": "https://erinnermich.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-31T11:57:06Z",
+    "featured": false
+  },
+  {
+    "id": "Tennisturnier",
+    "name": "Tennisturnier",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🎾",
+    "desc": {
+      "de": "Für kleine Tennisturniere",
+      "en": "For running small tennis tournaments"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Tennisturnier",
+    "live": "https://tennisturnier.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-31T11:54:58Z",
+    "featured": false
+  },
+  {
+    "id": "Zeiterfassung",
+    "name": "Zeiterfassung",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "⏱️",
+    "desc": {
+      "de": "Für die persönliche Arbeitszeiterfassung",
+      "en": "For personal work-time tracking"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Zeiterfassung",
+    "live": "https://zeiterfassung.daniel-rck.workers.dev/",
+    "stars": 0,
+    "pushed": "2026-12-31T11:54:54Z",
+    "featured": false
+  },
+  {
+    "id": "ZugFunk",
+    "name": "ZugFunk",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🚂",
+    "desc": {
+      "de": "Steuert den LEGO-DUPLO-Zug per Bluetooth, gemacht für Kleinkinder",
+      "en": "Control a LEGO DUPLO train over Bluetooth, made for toddlers"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/ZugFunk",
+    "live": "https://zugfunk.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-31T11:46:56Z",
+    "featured": false
+  },
+  {
     "id": "Hausverwaltung",
     "name": "Hausverwaltung",
     "owner": "daniel-rck",
@@ -304,7 +595,47 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/Hausverwaltung",
     "live": "https://hausverwaltung.daniel-rck.workers.dev",
     "stars": 1,
-    "pushed": "2026-12-25T18:47:31Z",
+    "pushed": "2026-12-31T11:44:51Z",
+    "featured": false
+  },
+  {
+    "id": "blinzel",
+    "name": "blinzel",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "apps",
+    "emoji": "👁️",
+    "desc": {
+      "de": "Schneller Bildbetrachter für Windows, macOS und Linux",
+      "en": "Fast image viewer for Windows, macOS and Linux"
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/blinzel",
+    "live": "https://amigo-labs.dev/blinzel",
+    "stars": 0,
+    "pushed": "2026-12-25T19:52:26Z",
+    "featured": false
+  },
+  {
+    "id": "Malbuch",
+    "name": "Malbuch",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🖍️",
+    "desc": {
+      "de": "Malbuch für Kinder von 3 bis 8 Jahren, das nie über die Linien malt",
+      "en": "Colouring book for children aged 3 to 8 that never paints over the lines"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Malbuch",
+    "live": "https://malbuch.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2026-12-25T18:44:28Z",
     "featured": false
   },
   {
@@ -348,343 +679,23 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "Tennisturnier",
-    "name": "Tennisturnier",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🎾",
-    "desc": {
-      "de": "Für kleine Tennisturniere",
-      "en": "For running small tennis tournaments"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Tennisturnier",
-    "live": "https://tennisturnier.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-25T18:42:00Z",
-    "featured": false
-  },
-  {
-    "id": "ErinnerMich",
-    "name": "ErinnerMich",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🔔",
-    "desc": {
-      "de": "Für wiederkehrende Erinnerungen und Gewohnheiten",
-      "en": "For recurring reminders and habit tracking"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/ErinnerMich",
-    "live": "https://erinnermich.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-25T18:41:04Z",
-    "featured": false
-  },
-  {
-    "id": "Zeiterfassung",
-    "name": "Zeiterfassung",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "⏱️",
-    "desc": {
-      "de": "Für die persönliche Arbeitszeiterfassung",
-      "en": "For personal work-time tracking"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Zeiterfassung",
-    "live": "https://zeiterfassung.daniel-rck.workers.dev/",
-    "stars": 0,
-    "pushed": "2026-12-25T18:39:10Z",
-    "featured": false
-  },
-  {
-    "id": "metropolis",
-    "name": "metropolis",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/metropolis",
-    "live": "https://metropolis.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-30T10:35:30Z",
-    "featured": false
-  },
-  {
-    "id": "website",
-    "name": "website",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/website",
-    "live": "https://amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-29T00:31:35Z",
-    "featured": false
-  },
-  {
-    "id": "arrakis-citizen-hulud",
-    "name": "arrakis-citizen-hulud",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "Dune meets Giants: Citizen Kabuto. Asymmetric 3D multiplayer.",
-      "en": "Dune meets Giants: Citizen Kabuto. Asymmetric 3D multiplayer."
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/arrakis-citizen-hulud",
-    "live": "https://arrakis.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-28T23:14:29Z",
-    "featured": false
-  },
-  {
-    "id": "ZugFunk",
-    "name": "ZugFunk",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "HTML"
-    ],
-    "repo": "https://github.com/daniel-rck/ZugFunk",
-    "live": "https://zugfunk.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-28T22:55:08Z",
-    "featured": false
-  },
-  {
-    "id": "clove",
-    "name": "clove",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/clove",
-    "live": "https://clove.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-28T09:54:28Z",
-    "featured": false
-  },
-  {
-    "id": "blinzel",
-    "name": "blinzel",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/blinzel",
-    "live": "https://amigo-labs.dev/blinzel",
-    "stars": 0,
-    "pushed": "2026-12-25T19:52:26Z",
-    "featured": false
-  },
-  {
-    "id": "krake",
-    "name": "krake",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/krake",
-    "live": "https://amigo-labs.dev/krake",
-    "stars": 0,
-    "pushed": "2026-12-25T18:49:55Z",
-    "featured": false
-  },
-  {
-    "id": "Malbuch",
-    "name": "Malbuch",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/daniel-rck/Malbuch",
-    "live": "https://malbuch.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-25T18:44:28Z",
-    "featured": false
-  },
-  {
     "id": "Tiere",
     "name": "Tiere",
     "owner": "daniel-rck",
     "page": "",
-    "category": "other",
-    "emoji": "✨",
+    "category": "apps",
+    "emoji": "🦁",
     "desc": {
-      "de": "",
-      "en": ""
+      "de": "Tierfotos und Tierlaute für Kinder",
+      "en": "Animal photos and sounds for children"
     },
     "tech": [
-      "TypeScript"
+      "PWA"
     ],
     "repo": "https://github.com/daniel-rck/Tiere",
     "live": "https://tiere.daniel-rck.workers.dev",
     "stars": 0,
     "pushed": "2026-12-25T18:41:27Z",
-    "featured": false
-  },
-  {
-    "id": "diomano",
-    "name": "diomano",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/diomano",
-    "live": "https://diomano.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-23T08:39:19Z",
-    "featured": false
-  },
-  {
-    "id": "sofarr",
-    "name": "sofarr",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/sofarr",
-    "live": null,
-    "stars": 0,
-    "pushed": "2026-12-25T18:39:35Z",
-    "featured": false
-  },
-  {
-    "id": "skills",
-    "name": "skills",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "JavaScript"
-    ],
-    "repo": "https://github.com/amigo-labs/skills",
-    "live": null,
-    "stars": 0,
-    "pushed": "2026-12-25T18:37:23Z",
-    "featured": false
-  },
-  {
-    "id": "trommel",
-    "name": "trommel",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/trommel",
-    "live": null,
-    "stars": 0,
-    "pushed": "2026-12-25T18:35:27Z",
-    "featured": false
-  },
-  {
-    "id": "threadwalker",
-    "name": "threadwalker",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "other",
-    "emoji": "✨",
-    "desc": {
-      "de": "",
-      "en": ""
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/threadwalker",
-    "live": null,
-    "stars": 0,
-    "pushed": "2026-12-10T15:15:16Z",
     "featured": false
   }
 ];
