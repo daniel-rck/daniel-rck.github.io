@@ -101,6 +101,28 @@ window.PAGES = [
 
 window.PROJECTS = [
   {
+    "id": "diomano",
+    "name": "diomano",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "games",
+    "emoji": "🌋",
+    "desc": {
+      "de": "1-gegen-1-Götterspiel auf einem Kugelplaneten — du formst das Land, dein Volk erledigt den Rest",
+      "en": "1v1 god game on a spherical planet — you shape the land, your people do the rest"
+    },
+    "tech": [
+      "Rust",
+      "WASM",
+      "Three.js"
+    ],
+    "repo": "https://github.com/amigo-labs/diomano",
+    "live": "https://diomano.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T11:56:43Z",
+    "featured": false
+  },
+  {
     "id": "clove",
     "name": "clove",
     "owner": "amigo-labs",
@@ -118,7 +140,89 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/clove",
     "live": "https://clove.amigo-labs.dev",
     "stars": 0,
-    "pushed": "2026-12-31T12:04:45Z",
+    "pushed": "2027-01-01T11:53:46Z",
+    "featured": false
+  },
+  {
+    "id": "Tonspur",
+    "name": "Tonspur",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "games",
+    "emoji": "🎥",
+    "desc": {
+      "de": "Film-Ratespiel anhand der Musik",
+      "en": "Movie guessing game based on the soundtrack"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Tonspur",
+    "live": "https://tonspur.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T11:50:43Z",
+    "featured": false
+  },
+  {
+    "id": "Minispiele",
+    "name": "Minispiele",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "games",
+    "emoji": "🕹️",
+    "desc": {
+      "de": "65 Minispiele in einer Offline-App",
+      "en": "65 mini-games in one offline app"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Minispiele",
+    "live": "https://minispiele.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T11:48:33Z",
+    "featured": false
+  },
+  {
+    "id": "HamsterFlight",
+    "name": "HamsterFlight",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "games",
+    "emoji": "🐹",
+    "desc": {
+      "de": "Browser-Portierung des Flash-Klassikers Flight of the Hamsters, aus dem Bytecode rekonstruiert",
+      "en": "Browser port of the Flash classic Flight of the Hamsters, rebuilt from its bytecode"
+    },
+    "tech": [
+      "TypeScript",
+      "PixiJS"
+    ],
+    "repo": "https://github.com/daniel-rck/HamsterFlight",
+    "live": "https://hamsterflight.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T11:42:16Z",
+    "featured": false
+  },
+  {
+    "id": "arrakis-citizen-hulud",
+    "name": "arrakis-citizen-hulud",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "games",
+    "emoji": "🪱",
+    "desc": {
+      "de": "Asymmetrischer 3D-Mehrspieler: ein riesiger Sandwurm gegen Harkonnen und Fremen",
+      "en": "Asymmetric 3D multiplayer: one giant sandworm against Harkonnen and Fremen"
+    },
+    "tech": [
+      "TypeScript",
+      "Three.js"
+    ],
+    "repo": "https://github.com/amigo-labs/arrakis-citizen-hulud",
+    "live": "https://arrakis.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T10:12:07Z",
     "featured": false
   },
   {
@@ -143,110 +247,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "HamsterFlight",
-    "name": "HamsterFlight",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "games",
-    "emoji": "🐹",
-    "desc": {
-      "de": "Browser-Portierung des Flash-Klassikers Flight of the Hamsters, aus dem Bytecode rekonstruiert",
-      "en": "Browser port of the Flash classic Flight of the Hamsters, rebuilt from its bytecode"
-    },
-    "tech": [
-      "TypeScript",
-      "PixiJS"
-    ],
-    "repo": "https://github.com/daniel-rck/HamsterFlight",
-    "live": "https://hamsterflight.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-30T08:23:15Z",
-    "featured": false
-  },
-  {
-    "id": "arrakis-citizen-hulud",
-    "name": "arrakis-citizen-hulud",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "games",
-    "emoji": "🪱",
-    "desc": {
-      "de": "Asymmetrischer 3D-Mehrspieler: ein riesiger Sandwurm gegen Harkonnen und Fremen",
-      "en": "Asymmetric 3D multiplayer: one giant sandworm against Harkonnen and Fremen"
-    },
-    "tech": [
-      "TypeScript",
-      "Three.js"
-    ],
-    "repo": "https://github.com/amigo-labs/arrakis-citizen-hulud",
-    "live": "https://arrakis.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-28T23:14:29Z",
-    "featured": false
-  },
-  {
-    "id": "Minispiele",
-    "name": "Minispiele",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "games",
-    "emoji": "🕹️",
-    "desc": {
-      "de": "65 Minispiele in einer Offline-App",
-      "en": "65 mini-games in one offline app"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Minispiele",
-    "live": "https://minispiele.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-25T18:43:30Z",
-    "featured": false
-  },
-  {
-    "id": "Tonspur",
-    "name": "Tonspur",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "games",
-    "emoji": "🎥",
-    "desc": {
-      "de": "Film-Ratespiel anhand der Musik",
-      "en": "Movie guessing game based on the soundtrack"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Tonspur",
-    "live": "https://tonspur.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-25T18:39:40Z",
-    "featured": false
-  },
-  {
-    "id": "diomano",
-    "name": "diomano",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "games",
-    "emoji": "🌋",
-    "desc": {
-      "de": "1-gegen-1-Götterspiel auf einem Kugelplaneten — du formst das Land, dein Volk erledigt den Rest",
-      "en": "1v1 god game on a spherical planet — you shape the land, your people do the rest"
-    },
-    "tech": [
-      "Rust",
-      "WASM",
-      "Three.js"
-    ],
-    "repo": "https://github.com/amigo-labs/diomano",
-    "live": "https://diomano.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-23T08:39:19Z",
-    "featured": false
-  },
-  {
     "id": "threadwalker",
     "name": "threadwalker",
     "owner": "amigo-labs",
@@ -263,7 +263,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/threadwalker",
     "live": null,
     "stars": 0,
-    "pushed": "2026-12-10T15:15:16Z",
+    "pushed": "2027-01-01T11:39:24Z",
     "featured": false
   },
   {
@@ -286,27 +286,7 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/pincel",
     "live": "https://pincel.amigo-labs.dev",
     "stars": 8,
-    "pushed": "2026-12-31T02:27:35Z",
-    "featured": false
-  },
-  {
-    "id": "werft",
-    "name": "werft",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "creative",
-    "emoji": "🎮",
-    "desc": {
-      "de": "2D-Pixel-Art-Game-Engine in Rust",
-      "en": "2D pixel art game engine in Rust"
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/werft",
-    "live": null,
-    "stars": 4,
-    "pushed": "2026-12-31T12:03:17Z",
+    "pushed": "2027-01-01T12:22:30Z",
     "featured": false
   },
   {
@@ -329,7 +309,27 @@ window.PROJECTS = [
     "repo": "https://github.com/amigo-labs/trommel",
     "live": null,
     "stars": 0,
-    "pushed": "2026-12-25T18:35:27Z",
+    "pushed": "2027-01-01T12:21:58Z",
+    "featured": false
+  },
+  {
+    "id": "werft",
+    "name": "werft",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "creative",
+    "emoji": "🎮",
+    "desc": {
+      "de": "2D-Pixel-Art-Game-Engine in Rust",
+      "en": "2D pixel art game engine in Rust"
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/werft",
+    "live": null,
+    "stars": 4,
+    "pushed": "2027-01-01T11:43:13Z",
     "featured": false
   },
   {
@@ -350,7 +350,50 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/Codes",
     "live": "https://codes.daniel-rck.workers.dev",
     "stars": 0,
-    "pushed": "2026-12-31T12:12:11Z",
+    "pushed": "2027-01-01T11:40:39Z",
+    "featured": false
+  },
+  {
+    "id": "native",
+    "name": "native",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "dev",
+    "emoji": "📦",
+    "desc": {
+      "de": "Native Node.js-Pakete auf Rust-Basis, dazu WASM für den Browser",
+      "en": "Rust-powered native Node.js packages, plus wasm for the browser"
+    },
+    "tech": [
+      "Rust",
+      "WASM",
+      "Node"
+    ],
+    "repo": "https://github.com/amigo-labs/native",
+    "live": "https://amigo-labs.dev/native",
+    "stars": 1,
+    "pushed": "2027-01-01T10:49:51Z",
+    "featured": false
+  },
+  {
+    "id": "krake",
+    "name": "krake",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "dev",
+    "emoji": "⬇️",
+    "desc": {
+      "de": "Plattformübergreifender Download-Manager",
+      "en": "Cross-platform download manager"
+    },
+    "tech": [
+      "Rust",
+      "Tauri"
+    ],
+    "repo": "https://github.com/amigo-labs/krake",
+    "live": "https://amigo-labs.dev/krake",
+    "stars": 0,
+    "pushed": "2027-01-01T08:53:25Z",
     "featured": false
   },
   {
@@ -374,46 +417,45 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "native",
-    "name": "native",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
+    "id": "nuget-workbench-vscode",
+    "name": "nuget-workbench-vscode",
+    "owner": "nuget-workbench",
+    "page": "",
     "category": "dev",
-    "emoji": "📦",
+    "emoji": "🧩",
     "desc": {
-      "de": "Native Node.js-Pakete auf Rust-Basis, dazu WASM für den Browser",
-      "en": "Rust-powered native Node.js packages, plus wasm for the browser"
+      "de": "NuGet-Paketmanager für VS Code mit Schwachstellen-Scan",
+      "en": "NuGet package manager for VS Code with vulnerability scanning"
     },
     "tech": [
-      "Rust",
-      "WASM",
-      "Node"
+      "VS Code",
+      "TypeScript"
     ],
-    "repo": "https://github.com/amigo-labs/native",
-    "live": "https://amigo-labs.dev/native",
-    "stars": 1,
-    "pushed": "2026-12-29T00:01:46Z",
+    "repo": "https://github.com/nuget-workbench/nuget-workbench-vscode",
+    "live": null,
+    "stars": 10,
+    "pushed": "2027-01-01T11:57:28Z",
     "featured": false
   },
   {
-    "id": "krake",
-    "name": "krake",
+    "id": "sofarr",
+    "name": "sofarr",
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "dev",
-    "emoji": "⬇️",
+    "emoji": "🛋️",
     "desc": {
-      "de": "Plattformübergreifender Download-Manager",
-      "en": "Cross-platform download manager"
+      "de": "Ein schlanker Dienst, der Filme und Serien verwaltet",
+      "en": "One lightweight service that manages movies and TV shows"
     },
     "tech": [
       "Rust",
-      "Tauri"
+      "Svelte"
     ],
-    "repo": "https://github.com/amigo-labs/krake",
-    "live": "https://amigo-labs.dev/krake",
+    "repo": "https://github.com/amigo-labs/sofarr",
+    "live": null,
     "stars": 0,
-    "pushed": "2026-12-25T18:49:55Z",
+    "pushed": "2027-01-01T08:52:37Z",
     "featured": false
   },
   {
@@ -457,45 +499,103 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "sofarr",
-    "name": "sofarr",
+    "id": "blinzel",
+    "name": "blinzel",
     "owner": "amigo-labs",
     "page": "amigo-labs",
-    "category": "dev",
-    "emoji": "🛋️",
+    "category": "apps",
+    "emoji": "👁️",
     "desc": {
-      "de": "Ein schlanker Dienst, der Filme und Serien verwaltet",
-      "en": "One lightweight service that manages movies and TV shows"
+      "de": "Schneller Bildbetrachter für Windows, macOS und Linux",
+      "en": "Fast image viewer for Windows, macOS and Linux"
     },
     "tech": [
-      "Rust",
-      "Svelte"
+      "Rust"
     ],
-    "repo": "https://github.com/amigo-labs/sofarr",
-    "live": null,
+    "repo": "https://github.com/amigo-labs/blinzel",
+    "live": "https://amigo-labs.dev/blinzel",
     "stars": 0,
-    "pushed": "2026-12-25T18:39:35Z",
+    "pushed": "2027-01-01T11:55:07Z",
     "featured": false
   },
   {
-    "id": "nuget-workbench-vscode",
-    "name": "nuget-workbench-vscode",
-    "owner": "nuget-workbench",
+    "id": "Tiere",
+    "name": "Tiere",
+    "owner": "daniel-rck",
     "page": "",
-    "category": "dev",
-    "emoji": "🧩",
+    "category": "apps",
+    "emoji": "🦁",
     "desc": {
-      "de": "NuGet-Paketmanager für VS Code mit Schwachstellen-Scan",
-      "en": "NuGet package manager for VS Code with vulnerability scanning"
+      "de": "Tierfotos und Tierlaute für Kinder",
+      "en": "Animal photos and sounds for children"
     },
     "tech": [
-      "VS Code",
-      "TypeScript"
+      "PWA"
     ],
-    "repo": "https://github.com/nuget-workbench/nuget-workbench-vscode",
-    "live": null,
-    "stars": 10,
-    "pushed": "2026-10-13T19:33:40Z",
+    "repo": "https://github.com/daniel-rck/Tiere",
+    "live": "https://tiere.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T11:51:48Z",
+    "featured": false
+  },
+  {
+    "id": "Tankzettel",
+    "name": "Tankzettel",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "⛽",
+    "desc": {
+      "de": "Zum Erfassen und Auswerten von Tankquittungen",
+      "en": "For capturing and analyzing fuel receipts"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Tankzettel",
+    "live": "https://tankzettel.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T11:51:18Z",
+    "featured": false
+  },
+  {
+    "id": "Pizzateig",
+    "name": "Pizzateig",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🍕",
+    "desc": {
+      "de": "Pizzateig-Rechner mit intelligenter Skalierung und lokalem Rezept-Sharing",
+      "en": "Pizza dough calculator with smart scaling and local recipe sharing"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Pizzateig",
+    "live": "https://pizzateig.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T10:11:03Z",
+    "featured": false
+  },
+  {
+    "id": "ErinnerMich",
+    "name": "ErinnerMich",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🔔",
+    "desc": {
+      "de": "Für wiederkehrende Erinnerungen und Gewohnheiten",
+      "en": "For recurring reminders and habit tracking"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/ErinnerMich",
+    "live": "https://erinnermich.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T00:45:13Z",
     "featured": false
   },
   {
@@ -515,7 +615,7 @@ window.PROJECTS = [
     "repo": "https://github.com/daniel-rck/Hausverwaltung",
     "live": "https://hausverwaltung.daniel-rck.workers.dev",
     "stars": 1,
-    "pushed": "2026-12-31T12:13:42Z",
+    "pushed": "2027-01-01T00:44:50Z",
     "featured": false
   },
   {
@@ -596,106 +696,6 @@ window.PROJECTS = [
     "live": "https://tennisturnier.daniel-rck.workers.dev",
     "stars": 0,
     "pushed": "2026-12-31T12:03:23Z",
-    "featured": false
-  },
-  {
-    "id": "ErinnerMich",
-    "name": "ErinnerMich",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🔔",
-    "desc": {
-      "de": "Für wiederkehrende Erinnerungen und Gewohnheiten",
-      "en": "For recurring reminders and habit tracking"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/ErinnerMich",
-    "live": "https://erinnermich.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-31T11:57:06Z",
-    "featured": false
-  },
-  {
-    "id": "blinzel",
-    "name": "blinzel",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "apps",
-    "emoji": "👁️",
-    "desc": {
-      "de": "Schneller Bildbetrachter für Windows, macOS und Linux",
-      "en": "Fast image viewer for Windows, macOS and Linux"
-    },
-    "tech": [
-      "Rust"
-    ],
-    "repo": "https://github.com/amigo-labs/blinzel",
-    "live": "https://amigo-labs.dev/blinzel",
-    "stars": 0,
-    "pushed": "2026-12-25T19:52:26Z",
-    "featured": false
-  },
-  {
-    "id": "Pizzateig",
-    "name": "Pizzateig",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🍕",
-    "desc": {
-      "de": "Pizzateig-Rechner mit intelligenter Skalierung und lokalem Rezept-Sharing",
-      "en": "Pizza dough calculator with smart scaling and local recipe sharing"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Pizzateig",
-    "live": "https://pizzateig.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-25T18:42:58Z",
-    "featured": false
-  },
-  {
-    "id": "Tankzettel",
-    "name": "Tankzettel",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "⛽",
-    "desc": {
-      "de": "Zum Erfassen und Auswerten von Tankquittungen",
-      "en": "For capturing and analyzing fuel receipts"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Tankzettel",
-    "live": "https://tankzettel.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-25T18:42:27Z",
-    "featured": false
-  },
-  {
-    "id": "Tiere",
-    "name": "Tiere",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🦁",
-    "desc": {
-      "de": "Tierfotos und Tierlaute für Kinder",
-      "en": "Animal photos and sounds for children"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Tiere",
-    "live": "https://tiere.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2026-12-25T18:41:27Z",
     "featured": false
   }
 ];
