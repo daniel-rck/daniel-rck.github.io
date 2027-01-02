@@ -101,6 +101,27 @@ window.PAGES = [
 
 window.PROJECTS = [
   {
+    "id": "arrakis-citizen-hulud",
+    "name": "arrakis-citizen-hulud",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "games",
+    "emoji": "🪱",
+    "desc": {
+      "de": "Asymmetrischer 3D-Mehrspieler: ein riesiger Sandwurm gegen Harkonnen und Fremen",
+      "en": "Asymmetric 3D multiplayer: one giant sandworm against Harkonnen and Fremen"
+    },
+    "tech": [
+      "TypeScript",
+      "Three.js"
+    ],
+    "repo": "https://github.com/amigo-labs/arrakis-citizen-hulud",
+    "live": "https://arrakis.amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T17:42:21Z",
+    "featured": false
+  },
+  {
     "id": "diomano",
     "name": "diomano",
     "owner": "amigo-labs",
@@ -205,27 +226,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "arrakis-citizen-hulud",
-    "name": "arrakis-citizen-hulud",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "games",
-    "emoji": "🪱",
-    "desc": {
-      "de": "Asymmetrischer 3D-Mehrspieler: ein riesiger Sandwurm gegen Harkonnen und Fremen",
-      "en": "Asymmetric 3D multiplayer: one giant sandworm against Harkonnen and Fremen"
-    },
-    "tech": [
-      "TypeScript",
-      "Three.js"
-    ],
-    "repo": "https://github.com/amigo-labs/arrakis-citizen-hulud",
-    "live": "https://arrakis.amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2027-01-01T10:12:07Z",
-    "featured": false
-  },
-  {
     "id": "metropolis",
     "name": "metropolis",
     "owner": "amigo-labs",
@@ -290,6 +290,26 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "werft",
+    "name": "werft",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "creative",
+    "emoji": "🎮",
+    "desc": {
+      "de": "2D-Pixel-Art-Game-Engine in Rust",
+      "en": "2D pixel art game engine in Rust"
+    },
+    "tech": [
+      "Rust"
+    ],
+    "repo": "https://github.com/amigo-labs/werft",
+    "live": null,
+    "stars": 4,
+    "pushed": "2027-01-01T17:55:51Z",
+    "featured": false
+  },
+  {
     "id": "trommel",
     "name": "trommel",
     "owner": "amigo-labs",
@@ -313,23 +333,66 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "werft",
-    "name": "werft",
+    "id": "website",
+    "name": "website",
     "owner": "amigo-labs",
     "page": "amigo-labs",
-    "category": "creative",
-    "emoji": "🎮",
+    "category": "dev",
+    "emoji": "🌐",
     "desc": {
-      "de": "2D-Pixel-Art-Game-Engine in Rust",
-      "en": "2D pixel art game engine in Rust"
+      "de": "Die Website von amigo-labs, gebaut aus den Daten der Projekte",
+      "en": "The amigo-labs website, built from each project's own data"
     },
     "tech": [
-      "Rust"
+      "TypeScript"
     ],
-    "repo": "https://github.com/amigo-labs/werft",
-    "live": null,
-    "stars": 4,
-    "pushed": "2027-01-01T11:43:13Z",
+    "repo": "https://github.com/amigo-labs/website",
+    "live": "https://amigo-labs.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T22:16:27Z",
+    "featured": false
+  },
+  {
+    "id": "native",
+    "name": "native",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "dev",
+    "emoji": "📦",
+    "desc": {
+      "de": "Native Node.js-Pakete auf Rust-Basis, dazu WASM für den Browser",
+      "en": "Rust-powered native Node.js packages, plus wasm for the browser"
+    },
+    "tech": [
+      "Rust",
+      "WASM",
+      "Node"
+    ],
+    "repo": "https://github.com/amigo-labs/native",
+    "live": "https://amigo-labs.dev/native",
+    "stars": 1,
+    "pushed": "2027-01-01T17:39:19Z",
+    "featured": false
+  },
+  {
+    "id": "krake",
+    "name": "krake",
+    "owner": "amigo-labs",
+    "page": "amigo-labs",
+    "category": "dev",
+    "emoji": "⬇️",
+    "desc": {
+      "de": "Plattformübergreifender Download-Manager",
+      "en": "Cross-platform download manager"
+    },
+    "tech": [
+      "Rust",
+      "Tauri"
+    ],
+    "repo": "https://github.com/amigo-labs/krake",
+    "live": "https://amigo-labs.dev/krake",
+    "stars": 0,
+    "pushed": "2027-01-01T16:08:34Z",
     "featured": false
   },
   {
@@ -354,66 +417,24 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "native",
-    "name": "native",
+    "id": "sofarr",
+    "name": "sofarr",
     "owner": "amigo-labs",
     "page": "amigo-labs",
     "category": "dev",
-    "emoji": "📦",
+    "emoji": "🛋️",
     "desc": {
-      "de": "Native Node.js-Pakete auf Rust-Basis, dazu WASM für den Browser",
-      "en": "Rust-powered native Node.js packages, plus wasm for the browser"
+      "de": "Ein schlanker Dienst, der Filme und Serien verwaltet",
+      "en": "One lightweight service that manages movies and TV shows"
     },
     "tech": [
       "Rust",
-      "WASM",
-      "Node"
+      "Svelte"
     ],
-    "repo": "https://github.com/amigo-labs/native",
-    "live": "https://amigo-labs.dev/native",
-    "stars": 1,
-    "pushed": "2027-01-01T10:49:51Z",
-    "featured": false
-  },
-  {
-    "id": "krake",
-    "name": "krake",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "dev",
-    "emoji": "⬇️",
-    "desc": {
-      "de": "Plattformübergreifender Download-Manager",
-      "en": "Cross-platform download manager"
-    },
-    "tech": [
-      "Rust",
-      "Tauri"
-    ],
-    "repo": "https://github.com/amigo-labs/krake",
-    "live": "https://amigo-labs.dev/krake",
+    "repo": "https://github.com/amigo-labs/sofarr",
+    "live": null,
     "stars": 0,
-    "pushed": "2027-01-01T08:53:25Z",
-    "featured": false
-  },
-  {
-    "id": "website",
-    "name": "website",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "dev",
-    "emoji": "🌐",
-    "desc": {
-      "de": "Die Website von amigo-labs, gebaut aus den Daten der Projekte",
-      "en": "The amigo-labs website, built from each project's own data"
-    },
-    "tech": [
-      "TypeScript"
-    ],
-    "repo": "https://github.com/amigo-labs/website",
-    "live": "https://amigo-labs.dev",
-    "stars": 0,
-    "pushed": "2026-12-31T11:57:37Z",
+    "pushed": "2027-01-01T17:29:17Z",
     "featured": false
   },
   {
@@ -435,27 +456,6 @@ window.PROJECTS = [
     "live": null,
     "stars": 10,
     "pushed": "2027-01-01T11:57:28Z",
-    "featured": false
-  },
-  {
-    "id": "sofarr",
-    "name": "sofarr",
-    "owner": "amigo-labs",
-    "page": "amigo-labs",
-    "category": "dev",
-    "emoji": "🛋️",
-    "desc": {
-      "de": "Ein schlanker Dienst, der Filme und Serien verwaltet",
-      "en": "One lightweight service that manages movies and TV shows"
-    },
-    "tech": [
-      "Rust",
-      "Svelte"
-    ],
-    "repo": "https://github.com/amigo-labs/sofarr",
-    "live": null,
-    "stars": 0,
-    "pushed": "2027-01-01T08:52:37Z",
     "featured": false
   },
   {
@@ -499,6 +499,66 @@ window.PROJECTS = [
     "featured": false
   },
   {
+    "id": "Tankzettel",
+    "name": "Tankzettel",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "⛽",
+    "desc": {
+      "de": "Zum Erfassen und Auswerten von Tankquittungen",
+      "en": "For capturing and analyzing fuel receipts"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Tankzettel",
+    "live": "https://tankzettel.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T17:38:14Z",
+    "featured": false
+  },
+  {
+    "id": "ErinnerMich",
+    "name": "ErinnerMich",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "🔔",
+    "desc": {
+      "de": "Für wiederkehrende Erinnerungen und Gewohnheiten",
+      "en": "For recurring reminders and habit tracking"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/ErinnerMich",
+    "live": "https://erinnermich.daniel-rck.workers.dev",
+    "stars": 0,
+    "pushed": "2027-01-01T17:36:31Z",
+    "featured": false
+  },
+  {
+    "id": "Zeiterfassung",
+    "name": "Zeiterfassung",
+    "owner": "daniel-rck",
+    "page": "",
+    "category": "apps",
+    "emoji": "⏱️",
+    "desc": {
+      "de": "Für die persönliche Arbeitszeiterfassung",
+      "en": "For personal work-time tracking"
+    },
+    "tech": [
+      "PWA"
+    ],
+    "repo": "https://github.com/daniel-rck/Zeiterfassung",
+    "live": "https://zeiterfassung.daniel-rck.workers.dev/",
+    "stars": 0,
+    "pushed": "2027-01-01T17:34:19Z",
+    "featured": false
+  },
+  {
     "id": "blinzel",
     "name": "blinzel",
     "owner": "amigo-labs",
@@ -539,26 +599,6 @@ window.PROJECTS = [
     "featured": false
   },
   {
-    "id": "Tankzettel",
-    "name": "Tankzettel",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "⛽",
-    "desc": {
-      "de": "Zum Erfassen und Auswerten von Tankquittungen",
-      "en": "For capturing and analyzing fuel receipts"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Tankzettel",
-    "live": "https://tankzettel.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2027-01-01T11:51:18Z",
-    "featured": false
-  },
-  {
     "id": "Pizzateig",
     "name": "Pizzateig",
     "owner": "daniel-rck",
@@ -576,26 +616,6 @@ window.PROJECTS = [
     "live": "https://pizzateig.daniel-rck.workers.dev",
     "stars": 0,
     "pushed": "2027-01-01T10:11:03Z",
-    "featured": false
-  },
-  {
-    "id": "ErinnerMich",
-    "name": "ErinnerMich",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "🔔",
-    "desc": {
-      "de": "Für wiederkehrende Erinnerungen und Gewohnheiten",
-      "en": "For recurring reminders and habit tracking"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/ErinnerMich",
-    "live": "https://erinnermich.daniel-rck.workers.dev",
-    "stars": 0,
-    "pushed": "2027-01-01T00:45:13Z",
     "featured": false
   },
   {
@@ -636,26 +656,6 @@ window.PROJECTS = [
     "live": "https://malbuch.daniel-rck.workers.dev",
     "stars": 0,
     "pushed": "2026-12-31T12:11:14Z",
-    "featured": false
-  },
-  {
-    "id": "Zeiterfassung",
-    "name": "Zeiterfassung",
-    "owner": "daniel-rck",
-    "page": "",
-    "category": "apps",
-    "emoji": "⏱️",
-    "desc": {
-      "de": "Für die persönliche Arbeitszeiterfassung",
-      "en": "For personal work-time tracking"
-    },
-    "tech": [
-      "PWA"
-    ],
-    "repo": "https://github.com/daniel-rck/Zeiterfassung",
-    "live": "https://zeiterfassung.daniel-rck.workers.dev/",
-    "stars": 0,
-    "pushed": "2026-12-31T12:10:33Z",
     "featured": false
   },
   {
